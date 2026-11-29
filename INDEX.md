@@ -224,3 +224,7 @@
 - [投资研究索引](research/finance/finance_index.md)
 - [GitHub 仓库](https://github.com/chenbokaix250/researchStudio)
 - SpaceX IPO 追踪: 见 OpenClaw memory/spacex-ipo-tracker.md
+
+## AI 技术专题
+
+- [物理 AI 与人形机器人的商业化](ai-tech/2026-11-15_%E7%89%A9%E7%90%86AI%E4%B8%8E%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E5%95%86%E4%B8%9A%E5%8C%96.md)
