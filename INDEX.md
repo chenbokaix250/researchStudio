@@ -1,230 +1,99 @@
-# 📚 研究报告目录索引
+# Research Studio 文档索引
 
-> 最后更新: 2026-09-02
+共收录 158 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
----
+## 分类导航
 
-## 📁 目录结构
+| 分类 | 文档数 | 内容 |
+| --- | ---: | --- |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 56 | AI Agent、大模型、知识库与工程实践 |
+| [工作业务研究](research/business/business_index.md) | 35 | Android 架构、工作实践与商业研究 |
+| [投资研究](research/finance/finance_index.md) | 26 | 资产配置、标的跟踪与分析报告 |
+| [社会话题](#社会话题) | 1 | 社会现象与热点 |
+| [AI 技术专题](#ai-技术专题) | 6 | 独立 AI 技术专题 |
+| [车载技术](#车载技术) | 1 | 汽车电子与车机技术 |
+| [每日治愈](#每日治愈) | 31 | 生活记录 |
+| [独立及其他研究](#独立及其他研究) | 2 | 跨领域研究报告 |
 
-| 目录 | 说明 | 内容 |
-|------|------|------|
-| `research/ai-tech/` | AI技术研究 | AI Agent、大模型、学习方法论、知识库、视频生成 |
-| `research/business/` | 工作业务研究 | Android架构、新能源汽车音频、副业赚钱、站群运营 |
-| `research/finance/` | 投资研究 | 正在投资、长期持有、跟随趋势三大分类 |
-| `.auto-git/` | 自动化配置 | Git 自动提交服务（系统文件） |
+## 最新文章
 
----
+| 日期 | 文档 | 分类 |
+| --- | --- | --- |
+| 2026-12-20 | [Noam Brown：AI 数学能力是否出现了相变](research/ai-tech/2026-12-20_Noam-Brown-AI%E6%95%B0%E5%AD%A6%E8%83%BD%E5%8A%9B%E7%9B%B8%E5%8F%98.md) | AI 技术研究 |
+| 2026-12-19 | [Neel Nanda 离开 DeepMind：模型能力增长与可解释性研究](research/ai-tech/2026-12-19_Neel-Nanda%E7%A6%BB%E8%81%8C%E4%B8%8EAI%E5%8F%AF%E8%A7%A3%E9%87%8A%E6%80%A7%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
+| 2026-12-19 | [Anthropic 限制 AI 预训练研究与开放生态](research/ai-tech/2026-12-19_Anthropic%E9%99%90%E5%88%B6AI%E9%A2%84%E8%AE%AD%E7%BB%83%E7%A0%94%E7%A9%B6%E4%B8%8E%E5%BC%80%E6%94%BE%E7%94%9F%E6%80%81.md) | AI 技术研究 |
+| 2026-12-18 | [Elad Gil：2027 年 AI 加速趋势研究](research/ai-tech/2026-12-18_Elad-Gil-2027%E5%B9%B4AI%E5%8A%A0%E9%80%9F%E8%B6%8B%E5%8A%BF%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
+| 2026-12-17 | [Tech Credit 与 AI 时代的工程决策](research/ai-tech/2026-12-17_Boris-Cherny-Tech-Credit%E4%B8%8E%E5%B7%A5%E7%A8%8B%E5%86%B3%E7%AD%96.md) | AI 技术研究 |
+| 2026-12-10 | [半百万人如何看待 AI：Anthropic 访谈研究的证据与边界](research/ai-tech/2026-12-10_anthropic-your-thoughts-on-ai-%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.md) | AI 技术研究 |
+| 2026-12-09 | [个人理财操作手册与年度财富日](research/finance/2026-12-09_%E4%B8%AA%E4%BA%BA%E7%90%86%E8%B4%A2%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C%E4%B8%8E%E5%B9%B4%E5%BA%A6%E8%B4%A2%E5%AF%8C%E6%97%A5.md) | 投资研究 |
+| 2026-12-01 | [AI 如何改变 SaaS 的护城河](research/business/2026-12-01_AI%E5%A6%82%E4%BD%95%E6%94%B9%E5%8F%98SaaS%E7%9A%84%E6%8A%A4%E5%9F%8E%E6%B2%B3.md) | 工作业务研究 |
+| 2026-11-30 | [AI 时代的个人创业与品牌经营](research/business/2026-11-30_AI%E6%97%B6%E4%BB%A3%E7%9A%84%E4%B8%AA%E4%BA%BA%E5%88%9B%E4%B8%9A%E4%B8%8E%E5%93%81%E7%89%8C%E7%BB%8F%E8%90%A5.md) | 工作业务研究 |
+| 2026-11-22 | [2026-11-22 每日治愈](life/2026-11-22_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) | 每日治愈 |
+| 2026-11-21 | [2026-11-21 每日治愈](life/2026-11-21_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) | 每日治愈 |
+| 2026-11-20 | [2026-11-20 每日治愈](life/2026-11-20_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) | 每日治愈 |
 
-## 📄 分类索引
+## 社会话题
 
-### 🤖 AI技术研究
-
-| 子分类 | 报告数量 | 索引链接 |
-|--------|---------|---------|
-| AI Agent技术 | 3篇 | [查看详细索引](research/ai-tech/ai-tech_index.md) |
-| 大模型与训练 | 3篇 | [查看详细索引](research/ai-tech/ai-tech_index.md) |
-| 知识库与工具实践 | 3篇 | [查看详细索引](research/ai-tech/ai-tech_index.md) |
-| AI学习方法论 | 2篇 | [查看详细索引](research/ai-tech/ai-tech_index.md) |
-| AI视频生成 | 1篇 | [查看详细索引](research/ai-tech/ai-tech_index.md) |
-| **思维模型** | 1篇 | [纳瓦尔体系](research/ai-tech/纳瓦尔体系-人一旦有了系统搞钱像呼吸一样自然-WSInsights.md) ⭐ **新增** |
-| **Claude Design** | 1篇 | |
-| **AGI/奇点预测** | 1篇 | |
-| **AI Coding 实战** | 1篇 | **新增** |
-
-**重点报告：**
-- [2026-05-11_聪明的弱者-用智力为失败编织的温柔陷阱-BrainBoss.md](research/ai-tech/2026-05-11_聪明的弱者-用智力为失败编织的温柔陷阱-BrainBoss.md) ⭐ **新增 2026-05-11**
-
-- [距离 AGI，还有 3 年](research/agi-singularity-prediction-orange.md) ⭐ **新增 2026-04-19** - Ray Kurzweil 预测、寿命逃逸速度、ColaOS 理念
-- [你不知道的 AI Coding：非技术人的上手、场景与实战-Tw93](research/ai-tech/AI-Coding-非技术人上手指南-Tw93.md) ⭐ **新增 2026-04-29**
-- [一文搞懂 Agent Harness](research/ai-tech/2026-05-06_一文搞懂AgentHarness-SaitoWu.md) ⭐ **新增 2026-05-06** - Agent Harness 工程实践
-
-
-- [纳瓦尔体系：人一旦有了系统，搞钱像呼吸一样自然](research/ai-tech/纳瓦尔体系-人一旦有了系统搞钱像呼吸一样自然-WSInsights.md) ⭐ **新增 2026-05-06** - 系统思维、财富逻辑、AI时代护城河
-- [Claude Design 系统提示词（中文版）](research/claude-design-system-prompt-cn.md) ⭐ **新增 2026-04-19**
-- [AI Agent Harness Engineering研究报告](research/ai-tech/AI%20Agent%20Harness%20Engineering研究报告.md)
-- [大模型训练原理路径与新实践-Tw93](research/ai-tech/大模型训练原理路径与新实践-Tw93.md)
-- [DeepSeek V4 与 Claude Sonnet 4.5 对比-北大教授观点](research/ai-tech/DeepSeek-V4-与Claude-Sonnet对比-北大教授观点.md)
-- [Obsidian + Claude Code 第二大脑实战教程](research/ai-tech/Obsidian-Claude-Code-第二大脑实战教程.md)
-
----
-
-### 💼 工作业务研究
-
-| 子分类 | 报告数量 | 索引链接 |
-|--------|---------|---------|
-| Android架构研究 | 2篇 | [查看详细索引](research/business/business_index.md) |
-| 新能源汽车音频技术 | 1篇 | [查看详细索引](research/business/business_index.md) |
-| 副业与赚钱资源 | 1篇 | [查看详细索引](research/business/business_index.md) |
-| 站群运营 | 1篇 | [查看详细索引](research/business/business_index.md) |
-
-**重点报告：**
-- [Android重大特性更新研究报告](research/business/Android-重大特性更新研究报告.md)
-- [新能源汽车音频实车标定技术研究报告](research/business/新能源汽车音频实车标定技术研究报告.md)
-- [一人公司站群运营实战：2000站方法论](research/business/一人公司站群运营实战-2000站方法论.md)
-
----
-
-### 📊 投资研究
-
-> 按投资策略分为：正在投资、长期持有、跟随趋势
-
-| 分类 | 报告数量 | 说明 |
-|------|---------|------|
-| 🔵 正在投资 | 7份 | 当前持仓标的，需定期复盘 |
-| 🟢 长期持有 | 2份 | 指数基金定投，穿越周期 |
-| 🟡 跟随趋势 | 6份 | 关注趋势，等待买入时机 |
-
-[查看完整投资索引](research/finance/finance_index.md)
-
-**持仓标的：**
-| 标的 | 类型 | 投资评级 |
-|------|------|---------|
-| NVDA 英伟达 | 美股 | 持有 |
-| GOOGL 谷歌 | 美股 | 买入 |
-| TSM 台积电 | 美股 | 待分析 |
-| 小米 | 港股 | 待分析 |
-| DRAM/NASA/VCX | ETF/美股 | 待分析 |
-
----
-
-- [2026-05-14_Android车机一拖多屏架构与后排屏控制系统研究报告.md](research/business/2026-05-14_Android车机一拖多屏架构与后排屏控制系统研究报告.md) ⭐ **新增 2026-05-14** - Android 车机多屏架构与后排屏控制系统研究
-
-## 📈 统计概览
-
-| 分类 | 报告总数 | 最近更新 |
-|------|---------|---------|
-| AI技术研究 | 48篇 | 2026-09-02 |
-| 工作业务研究 | 29篇 | 2026-08-18 |
-| 投资研究 | 9篇 | 2026-07-07 |
-| **总计** | **86篇** | - |
-
----
-
-## 🔧 自动化说明
-
-本仓库使用自动提交服务：
-- **监听目录**: `/Users/bokaichen/researchStuido`
-- **触发条件**: 文件创建/更新/删除
-- **提交延迟**: 5秒（合并多次变更）
-- **自动推送**: ✅ 推送到 GitHub
-
----
-
-## 📌 快速导航
-
-- [README](README.md) - 项目说明
-- [AI技术研究索引](research/ai-tech/ai-tech_index.md)
-- [工作业务研究索引](research/business/business_index.md)
-- [投资研究索引](research/finance/finance_index.md)
-- [GitHub 仓库](https://github.com/chenbokaix250/researchStudio)
-- SpaceX IPO 追踪: 见 OpenClaw memory/spacex-ipo-tracker.md
-
-| 目录 | 说明 | 内容 |
-|------|------|------|
-| `research/ai-tech/` | AI技术研究 | AI Agent、大模型、学习方法论、知识库、视频生成 |
-| `research/business/` | 工作业务研究 | Android架构、新能源汽车音频、副业赚钱、站群运营 |
-| `research/finance/` | 投资研究 | 正在投资、长期持有、跟随趋势三大分类 |
-| `.auto-git/` | 自动化配置 | Git 自动提交服务（系统文件） |
-
----
-
-## 📄 分类索引
-
-### 🤖 AI技术研究
-
-| 子分类 | 报告数量 | 索引链接 |
-|--------|---------|---------|
-| AI Agent技术 | 3篇 | [查看详细索引](research/ai-tech/ai-tech_index.md) |
-| 大模型与训练 | 3篇 | [查看详细索引](research/ai-tech/ai-tech_index.md) |
-| 知识库与工具实践 | 3篇 | [查看详细索引](research/ai-tech/ai-tech_index.md) |
-| AI学习方法论 | 2篇 | [查看详细索引](research/ai-tech/ai-tech_index.md) |
-| AI视频生成 | 1篇 | [查看详细索引](research/ai-tech/ai-tech_index.md) |
-| **思维模型** | 1篇 | [纳瓦尔体系](research/ai-tech/纳瓦尔体系-人一旦有了系统搞钱像呼吸一样自然-WSInsights.md) ⭐ **新增** |
-| **Claude Design** | 1篇 | |
-| **AGI/奇点预测** | 1篇 | |
-| **AI Coding 实战** | 1篇 | **新增** |
-
-**重点报告：**
-- [距离 AGI，还有 3 年](research/agi-singularity-prediction-orange.md) ⭐ **新增 2026-04-19** - Ray Kurzweil 预测、寿命逃逸速度、ColaOS 理念
-- [你不知道的 AI Coding：非技术人的上手、场景与实战-Tw93](research/ai-tech/AI-Coding-非技术人上手指南-Tw93.md)
-- [纳瓦尔体系：人一旦有了系统，搞钱像呼吸一样自然](research/ai-tech/纳瓦尔体系-人一旦有了系统搞钱像呼吸一样自然-WSInsights.md) ⭐ **新增 2026-05-06** ⭐ **新增 2026-04-29**
-- [Claude Design 系统提示词（中文版）](research/claude-design-system-prompt-cn.md) ⭐ **新增 2026-04-19**
-- [AI Agent Harness Engineering研究报告](research/ai-tech/AI%20Agent%20Harness%20Engineering研究报告.md)
-- [大模型训练原理路径与新实践-Tw93](research/ai-tech/大模型训练原理路径与新实践-Tw93.md)
-- [DeepSeek V4 与 Claude Sonnet 4.5 对比-北大教授观点](research/ai-tech/DeepSeek-V4-与Claude-Sonnet对比-北大教授观点.md)
-- [Obsidian + Claude Code 第二大脑实战教程](research/ai-tech/Obsidian-Claude-Code-第二大脑实战教程.md)
-
----
-
-### 💼 工作业务研究
-
-| 子分类 | 报告数量 | 索引链接 |
-|--------|---------|---------|
-| Android架构研究 | 2篇 | [查看详细索引](research/business/business_index.md) |
-| 新能源汽车音频技术 | 1篇 | [查看详细索引](research/business/business_index.md) |
-| 副业与赚钱资源 | 1篇 | [查看详细索引](research/business/business_index.md) |
-| 站群运营 | 1篇 | [查看详细索引](research/business/business_index.md) |
-
-**重点报告：**
-- [Android重大特性更新研究报告](research/business/Android-重大特性更新研究报告.md)
-- [新能源汽车音频实车标定技术研究报告](research/business/新能源汽车音频实车标定技术研究报告.md)
-- [一人公司站群运营实战：2000站方法论](research/business/一人公司站群运营实战-2000站方法论.md)
-
----
-
-### 📊 投资研究
-
-> 按投资策略分为：正在投资、长期持有、跟随趋势
-
-| 分类 | 报告数量 | 说明 |
-|------|---------|------|
-| 🔵 正在投资 | 7份 | 当前持仓标的，需定期复盘 |
-| 🟢 长期持有 | 2份 | 指数基金定投，穿越周期 |
-| 🟡 跟随趋势 | 6份 | 关注趋势，等待买入时机 |
-
-[查看完整投资索引](research/finance/finance_index.md)
-
-**持仓标的：**
-| 标的 | 类型 | 投资评级 |
-|------|------|---------|
-| NVDA 英伟达 | 美股 | 持有 |
-| GOOGL 谷歌 | 美股 | 买入 |
-| TSM 台积电 | 美股 | 待分析 |
-| 小米 | 港股 | 待分析 |
-| DRAM/NASA/VCX | ETF/美股 | 待分析 |
-
----
-
-## 📈 统计概览
-
-| 分类 | 报告总数 | 最近更新 |
-|------|---------|---------|
-| AI技术研究 | 48篇 | 2026-09-02 |
-| 工作业务研究 | 29篇 | 2026-08-18 |
-| 投资研究 | 9篇 | 2026-07-07 |
-| **总计** | **86篇** | - |
-
----
-
-## 🔧 自动化说明
-
-本仓库使用自动提交服务：
-- **监听目录**: `/Users/bokaichen/researchStuido`
-- **触发条件**: 文件创建/更新/删除
-- **提交延迟**: 5秒（合并多次变更）
-- **自动推送**: ✅ 推送到 GitHub
-
----
-
-## 📌 快速导航
-
-- [README](README.md) - 项目说明
-- [AI技术研究索引](research/ai-tech/ai-tech_index.md)
-- [工作业务研究索引](research/business/business_index.md)
-- [投资研究索引](research/finance/finance_index.md)
-- [GitHub 仓库](https://github.com/chenbokaix250/researchStudio)
-- SpaceX IPO 追踪: 见 OpenClaw memory/spacex-ipo-tracker.md
+| 日期 | 文档 |
+| --- | --- |
+| 2026-09-01 | [知乎热榜精选 ｜ 三天AI热榜精选](research/social/2026-09-01_%E7%9F%A5%E4%B9%8E%E7%83%AD%E6%A6%9C%E7%B2%BE%E9%80%89_%E4%B8%89%E5%A4%A9AI%E7%83%AD%E6%A6%9C%E7%B2%BE%E9%80%89.md) |
 
 ## AI 技术专题
 
-- [物理 AI 与人形机器人的商业化](ai-tech/2026-11-15_%E7%89%A9%E7%90%86AI%E4%B8%8E%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E5%95%86%E4%B8%9A%E5%8C%96.md)
+| 日期 | 文档 |
+| --- | --- |
+| 2026-11-15 | [物理 AI 与人形机器人的商业化](ai-tech/2026-11-15_%E7%89%A9%E7%90%86AI%E4%B8%8E%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E5%95%86%E4%B8%9A%E5%8C%96.md) |
+| 2026-08-10 | [一口气了解摩尔线程：张建中替英伟达管了十几年中国生意，昨晚宣布带公司去香港二次上市](ai-tech/2026-08-10_%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E8%B5%B4%E6%B8%AF%E4%BA%8C%E6%AC%A1%E4%B8%8A%E5%B8%82.md) |
+| 2026-07-13 | [腾讯 WorkBuddy 实战蓝皮书（开源）](ai-tech/2026-07-13_%E8%85%BE%E8%AE%AFWorkBuddy%E5%AE%9E%E6%88%98%E8%93%9D%E7%9A%AE%E4%B9%A6-%E8%8B%8D%E4%BD%95.md) |
+| 2026-07-01 | [缺失的手册：如何编写出色的Skills - Matt Pocock](ai-tech/2026-07-01_%E7%BC%BA%E5%A4%B1%E7%9A%84%E6%89%8B%E5%86%8C_%E5%A6%82%E4%BD%95%E7%BC%96%E5%86%99%E5%87%BA%E8%89%B2%E7%9A%84Skills_Matt_Pocock.md) |
+| 2026-07-01 | [The Missing Manual: How to Write Great Skills - Matt Pocock](ai-tech/2026-07-01_The_Missing_Manual_How_to_Write_Great_Skills_Matt_.md) |
+| — | [Claude Managed Agents: 构建生产级AI Agent](ai-tech/claude-managed-agents-technical-overview.md) |
+
+## 车载技术
+
+| 日期 | 文档 |
+| --- | --- |
+| — | [ONOFF下 1拖多的 accmode屏幕控制梳理](vehicle-tech/ONOFF%E4%B8%8B1%E6%8B%96%E5%A4%9A%E7%9A%84accmode%E5%B1%8F%E5%B9%95%E6%8E%A7%E5%88%B6%E6%A2%B3%E7%90%86.md) |
+
+## 每日治愈
+
+| 日期 | 文档 |
+| --- | --- |
+| 2026-11-22 | [2026-11-22 每日治愈](life/2026-11-22_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-21 | [2026-11-21 每日治愈](life/2026-11-21_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-20 | [2026-11-20 每日治愈](life/2026-11-20_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-19 | [2026-11-19 每日治愈](life/2026-11-19_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-18 | [2026-11-18 每日治愈](life/2026-11-18_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-17 | [2026-11-17 每日治愈](life/2026-11-17_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-16 | [2026-11-16 每日治愈](life/2026-11-16_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-15 | [2026-11-15 每日治愈](life/2026-11-15_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-14 | [2026-11-14 每日治愈](life/2026-11-14_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-13 | [2026-11-13 每日治愈](life/2026-11-13_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-12 | [2026-11-12 每日治愈](life/2026-11-12_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-11 | [2026-11-11 每日治愈](life/2026-11-11_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-10 | [2026-11-10 每日治愈](life/2026-11-10_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-09 | [2026-11-09 每日治愈](life/2026-11-09_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-08 | [2026-11-08 每日治愈](life/2026-11-08_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-07 | [2026-11-07 每日治愈](life/2026-11-07_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-06 | [2026-11-06 每日治愈](life/2026-11-06_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-05 | [2026-11-05 每日治愈](life/2026-11-05_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-04 | [2026-11-04 每日治愈](life/2026-11-04_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-03 | [2026-11-03 每日治愈](life/2026-11-03_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-02 | [2026-11-02 每日治愈](life/2026-11-02_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-11-01 | [2026-11-01 每日治愈](life/2026-11-01_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-10-31 | [2026-10-31 每日治愈](life/2026-10-31_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-10-30 | [2026-10-30 每日治愈](life/2026-10-30_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-10-29 | [2026-10-29 每日治愈](life/2026-10-29_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-10-28 | [2026-10-28 每日治愈](life/2026-10-28_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-10-27 | [2026-10-27 每日治愈](life/2026-10-27_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-10-26 | [2026-10-26 每日治愈](life/2026-10-26_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-10-25 | [2026-10-25 每日治愈](life/2026-10-25_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-10-24 | [2026-10-24 每日治愈](life/2026-10-24_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+| 2026-09-30 | [2026-09-30_每日治愈](life/2026-09-30_%E6%AF%8F%E6%97%A5%E6%B2%BB%E6%84%88.md) |
+
+## 独立及其他研究
+
+| 日期 | 文档 |
+| --- | --- |
+| 2026-04-19 | [距离 AGI，还有 3 年](research/agi-singularity-prediction-orange.md) |
+| — | [Claude Design 系统提示词（中文版）](research/claude-design-system-prompt-cn.md) |
