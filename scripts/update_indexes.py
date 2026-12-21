@@ -23,7 +23,6 @@ CATEGORIES = [
     ("research/social", "社会话题", "社会现象与热点", None),
     ("ai-tech", "AI 技术专题", "独立 AI 技术专题", None),
     ("vehicle-tech", "车载技术", "汽车电子与车机技术", None),
-    ("life", "每日治愈", "生活记录", None),
 ]
 
 FINANCE_SECTIONS = {
