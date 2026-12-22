@@ -2,12 +2,13 @@
 
 AI Agent、大模型、知识库与工程实践
 
-共 56 篇文档，按日期倒序排列。
+共 57 篇文档，按日期倒序排列。
 
 [返回总索引](../../INDEX.md)
 
 | 日期 | 文档 |
 | --- | --- |
+| 2026-12-22 | [Anthropic 对齐训练与评估方法研究](2026-12-22_Anthropic%E5%AF%B9%E9%BD%90%E8%AE%AD%E7%BB%83%E4%B8%8E%E8%AF%84%E4%BC%B0%E6%96%B9%E6%B3%95%E7%A0%94%E7%A9%B6.md) |
 | 2026-12-20 | [Noam Brown：AI 数学能力是否出现了相变](2026-12-20_Noam-Brown-AI%E6%95%B0%E5%AD%A6%E8%83%BD%E5%8A%9B%E7%9B%B8%E5%8F%98.md) |
 | 2026-12-19 | [Neel Nanda 离开 DeepMind：模型能力增长与可解释性研究](2026-12-19_Neel-Nanda%E7%A6%BB%E8%81%8C%E4%B8%8EAI%E5%8F%AF%E8%A7%A3%E9%87%8A%E6%80%A7%E7%A0%94%E7%A9%B6.md) |
 | 2026-12-19 | [Anthropic 限制 AI 预训练研究与开放生态](2026-12-19_Anthropic%E9%99%90%E5%88%B6AI%E9%A2%84%E8%AE%AD%E7%BB%83%E7%A0%94%E7%A9%B6%E4%B8%8E%E5%BC%80%E6%94%BE%E7%94%9F%E6%80%81.md) |
