@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 129 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 130 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 57 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 58 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 36 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 26 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
@@ -18,6 +18,7 @@
 
 | 日期 | 文档 | 分类 |
 | --- | --- | --- |
+| 2026-12-22 | [Kimi K3.2 Flash 模型与代理成本研究](research/ai-tech/2026-12-22_Kimi-K3.2-Flash%E6%A8%A1%E5%9E%8B%E4%B8%8E%E4%BB%A3%E7%90%86%E6%88%90%E6%9C%AC%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
 | 2026-12-22 | [Anthropic 对齐训练与评估方法研究](research/ai-tech/2026-12-22_Anthropic%E5%AF%B9%E9%BD%90%E8%AE%AD%E7%BB%83%E4%B8%8E%E8%AF%84%E4%BC%B0%E6%96%B9%E6%B3%95%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
 | 2026-12-21 | [AI 时代资深程序员的一人公司与 30 天创业实验](research/business/2026-12-21_AI%E6%97%B6%E4%BB%A3%E8%B5%84%E6%B7%B1%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E4%B8%8E30%E5%A4%A9%E5%88%9B%E4%B8%9A%E5%AE%9E%E9%AA%8C.md) | 工作业务研究 |
 | 2026-12-20 | [Noam Brown：AI 数学能力是否出现了相变](research/ai-tech/2026-12-20_Noam-Brown-AI%E6%95%B0%E5%AD%A6%E8%83%BD%E5%8A%9B%E7%9B%B8%E5%8F%98.md) | AI 技术研究 |
@@ -29,7 +30,6 @@
 | 2026-12-09 | [个人理财操作手册与年度财富日](research/finance/2026-12-09_%E4%B8%AA%E4%BA%BA%E7%90%86%E8%B4%A2%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C%E4%B8%8E%E5%B9%B4%E5%BA%A6%E8%B4%A2%E5%AF%8C%E6%97%A5.md) | 投资研究 |
 | 2026-12-01 | [AI 如何改变 SaaS 的护城河](research/business/2026-12-01_AI%E5%A6%82%E4%BD%95%E6%94%B9%E5%8F%98SaaS%E7%9A%84%E6%8A%A4%E5%9F%8E%E6%B2%B3.md) | 工作业务研究 |
 | 2026-11-30 | [AI 时代的个人创业与品牌经营](research/business/2026-11-30_AI%E6%97%B6%E4%BB%A3%E7%9A%84%E4%B8%AA%E4%BA%BA%E5%88%9B%E4%B8%9A%E4%B8%8E%E5%93%81%E7%89%8C%E7%BB%8F%E8%90%A5.md) | 工作业务研究 |
-| 2026-11-15 | [物理 AI 与人形机器人的商业化](ai-tech/2026-11-15_%E7%89%A9%E7%90%86AI%E4%B8%8E%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E5%95%86%E4%B8%9A%E5%8C%96.md) | AI 技术专题 |
 
 ## 社会话题
 
