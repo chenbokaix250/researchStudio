@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 132 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 133 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 60 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 61 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 36 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 26 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
@@ -19,6 +19,7 @@
 | 日期 | 文档 | 分类 |
 | --- | --- | --- |
 | 2026-12-24 | [Boris Cherny 如何使用 Claude Code：云端项目与端到端验收](research/ai-tech/2026-12-24_Boris-Cherny%E7%9A%84Claude-Code%E5%B7%A5%E4%BD%9C%E6%B5%81.md) | AI 技术研究 |
+| 2026-12-23 | [每天 15 分钟的 AI 家庭辅导：用错题和提示记录安排下一课](research/ai-tech/2026-12-23_%E6%AF%8F%E5%A4%A915%E5%88%86%E9%92%9F%E7%9A%84AI%E5%AE%B6%E5%BA%AD%E8%BE%85%E5%AF%BC.md) | AI 技术研究 |
 | 2026-12-22 | [Kimi K3.2 Flash 模型与代理成本研究](research/ai-tech/2026-12-22_Kimi-K3.2-Flash%E6%A8%A1%E5%9E%8B%E4%B8%8E%E4%BB%A3%E7%90%86%E6%88%90%E6%9C%AC%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
 | 2026-12-22 | [Anthropic 对齐训练与评估方法研究](research/ai-tech/2026-12-22_Anthropic%E5%AF%B9%E9%BD%90%E8%AE%AD%E7%BB%83%E4%B8%8E%E8%AF%84%E4%BC%B0%E6%96%B9%E6%B3%95%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
 | 2026-12-21 | [AI 时代资深程序员的一人公司与 30 天创业实验](research/business/2026-12-21_AI%E6%97%B6%E4%BB%A3%E8%B5%84%E6%B7%B1%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E4%B8%8E30%E5%A4%A9%E5%88%9B%E4%B8%9A%E5%AE%9E%E9%AA%8C.md) | 工作业务研究 |
@@ -29,7 +30,6 @@
 | 2026-12-18 | [Elad Gil：2027 年 AI 加速趋势研究](research/ai-tech/2026-12-18_Elad-Gil-2027%E5%B9%B4AI%E5%8A%A0%E9%80%9F%E8%B6%8B%E5%8A%BF%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
 | 2026-12-17 | [Tech Credit 与 AI 时代的工程决策](research/ai-tech/2026-12-17_Boris-Cherny-Tech-Credit%E4%B8%8E%E5%B7%A5%E7%A8%8B%E5%86%B3%E7%AD%96.md) | AI 技术研究 |
 | 2026-12-10 | [半百万人如何看待 AI：Anthropic 访谈研究的证据与边界](research/ai-tech/2026-12-10_anthropic-your-thoughts-on-ai-%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.md) | AI 技术研究 |
-| 2026-12-09 | [个人理财操作手册与年度财富日](research/finance/2026-12-09_%E4%B8%AA%E4%BA%BA%E7%90%86%E8%B4%A2%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C%E4%B8%8E%E5%B9%B4%E5%BA%A6%E8%B4%A2%E5%AF%8C%E6%97%A5.md) | 投资研究 |
 
 ## 社会话题
 
