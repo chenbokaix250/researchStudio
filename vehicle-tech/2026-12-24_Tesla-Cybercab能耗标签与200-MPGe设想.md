@@ -4,14 +4,14 @@
 - 原帖发布时间：2026-12-24 14:01:25（北京时间）
 - 窗口内引用：Elon Musk（@elonmusk），2026-12-25 00:32:59（北京时间）
 - 检索窗口：2026-12-25 00:03–04:03（北京时间）
-- 来源：[X 原帖](https://x.com/XFreeze/status/2135979137798132054) · [原帖全文镜像](https://xitter.cf/XFreeze/status/2135979137798132054) · [Musk 引用帖](https://x.com/elonmusk/status/2136138076024140104)
+- 来源：[X 原帖](https://x.com/XFreeze/status/2135979137798132054) · [原帖全文镜像](https://nitter.cf/XFreeze/status/2135979137798132054) · [Musk 引用帖](https://x.com/elonmusk/status/2136138076024140104)
 - 外部报道：[Musk Floats 200 MPGe for Tesla Cybercab, About 14% Above Current Rating](https://eletric-vehicles.com/tesla/tesla-cybercab-might-reach-200-mpge-musk-says-after-sticker-shows-176/)，Cláudio Afonso，页面标注美东 2026-12-24 12:50，即北京时间 2026-12-25 01:50。正文可读。
 
 ## 入选依据与热度
 
 这条 X 帖把车辆标签上的能效和续航数字放在同一张比较表里。Musk 于 00:32 引用该帖，提出 200 MPGe 的可能性，随后 Cláudio Afonso 的报道用标签和认证资料补充了测量口径。
 
-公开镜像显示，X Freeze 原帖累计约 66.4 万次浏览；另一公开快照记录 Musk 引用帖累计约 38.9 万次浏览。快照未标明精确的互动采集时间，两者是各自帖文的累计数字，窗口内新增浏览数无法由此推算。[原帖热度快照](https://xitter.cf/XFreeze/status/2135979137798132054) · [引用帖热度快照](https://elonmuskarchive.org/posts/2136138076024140104)。
+公开镜像显示，X Freeze 原帖累计约 66.4 万次浏览；另一公开快照记录 Musk 引用帖累计约 38.9 万次浏览。快照未标明精确的互动采集时间，两者是各自帖文的累计数字，窗口内新增浏览数无法由此推算。[原帖热度快照](https://nitter.cf/XFreeze/status/2135979137798132054) · [引用帖热度快照](https://elonmuskarchive.org/posts/2136138076024140104)。
 
 ## 中文译介
 
