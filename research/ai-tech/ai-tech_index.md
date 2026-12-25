@@ -2,12 +2,13 @@
 
 AI Agent、大模型、知识库与工程实践
 
-共 62 篇文档，按日期倒序排列。
+共 63 篇文档，按日期倒序排列。
 
 [返回总索引](../../INDEX.md)
 
 | 日期 | 文档 |
 | --- | --- |
+| 2026-12-26 | [Theo 发布 t3os：面向 AI 智能体的 Ubuntu 运行环境](2026-12-26_t3os%E9%9D%A2%E5%90%91AI%E6%99%BA%E8%83%BD%E4%BD%93%E7%9A%84Ubuntu%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83.md) |
 | 2026-12-24 | [OpenAI EIM-1 多智能体的目标偏移与人类反馈](2026-12-24_OpenAI-EIM-1%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%E7%9A%84%E7%9B%AE%E6%A0%87%E5%81%8F%E7%A7%BB%E4%B8%8E%E4%BA%BA%E7%B1%BB%E5%8F%8D%E9%A6%88.md) |
 | 2026-12-24 | [Boris Cherny 如何使用 Claude Code：云端项目与端到端验收](2026-12-24_Boris-Cherny%E7%9A%84Claude-Code%E5%B7%A5%E4%BD%9C%E6%B5%81.md) |
 | 2026-12-23 | [每天 15 分钟的 AI 家庭辅导：用错题和提示记录安排下一课](2026-12-23_%E6%AF%8F%E5%A4%A915%E5%88%86%E9%92%9F%E7%9A%84AI%E5%AE%B6%E5%BA%AD%E8%BE%85%E5%AF%BC.md) |
