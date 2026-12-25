@@ -1,6 +1,6 @@
 # Research Studio 文档索引
 
-共收录 134 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 135 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
@@ -11,13 +11,14 @@
 | [投资研究](research/finance/finance_index.md) | 26 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
 | [AI 技术专题](#ai-技术专题) | 6 | 独立 AI 技术专题 |
-| [车载技术](#车载技术) | 2 | 汽车电子与车机技术 |
+| [车载技术](#车载技术) | 3 | 汽车电子与车机技术 |
 | [独立及其他研究](#独立及其他研究) | 2 | 跨领域研究报告 |
 
 ## 最新文章
 
 | 日期 | 文档 | 分类 |
 | --- | --- | --- |
+| 2026-12-25 | [特斯拉 FSD v15.2 预告：点选车位与车头朝向](vehicle-tech/2026-12-25_Tesla-FSD-v15.2%E7%82%B9%E9%80%89%E6%B3%8A%E8%BD%A6%E4%B8%8E%E8%BD%A6%E5%A4%B4%E6%9C%9D%E5%90%91.md) | 车载技术 |
 | 2026-12-24 | [Tesla Cybercab 的能耗标签：176 MPGe 与 200 MPGe 设想](vehicle-tech/2026-12-24_Tesla-Cybercab%E8%83%BD%E8%80%97%E6%A0%87%E7%AD%BE%E4%B8%8E200-MPGe%E8%AE%BE%E6%83%B3.md) | 车载技术 |
 | 2026-12-24 | [Boris Cherny 如何使用 Claude Code：云端项目与端到端验收](research/ai-tech/2026-12-24_Boris-Cherny%E7%9A%84Claude-Code%E5%B7%A5%E4%BD%9C%E6%B5%81.md) | AI 技术研究 |
 | 2026-12-23 | [每天 15 分钟的 AI 家庭辅导：用错题和提示记录安排下一课](research/ai-tech/2026-12-23_%E6%AF%8F%E5%A4%A915%E5%88%86%E9%92%9F%E7%9A%84AI%E5%AE%B6%E5%BA%AD%E8%BE%85%E5%AF%BC.md) | AI 技术研究 |
@@ -29,7 +30,6 @@
 | 2026-12-19 | [Neel Nanda 离开 DeepMind：模型能力增长与可解释性研究](research/ai-tech/2026-12-19_Neel-Nanda%E7%A6%BB%E8%81%8C%E4%B8%8EAI%E5%8F%AF%E8%A7%A3%E9%87%8A%E6%80%A7%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
 | 2026-12-19 | [Anthropic 限制 AI 预训练研究与开放生态](research/ai-tech/2026-12-19_Anthropic%E9%99%90%E5%88%B6AI%E9%A2%84%E8%AE%AD%E7%BB%83%E7%A0%94%E7%A9%B6%E4%B8%8E%E5%BC%80%E6%94%BE%E7%94%9F%E6%80%81.md) | AI 技术研究 |
 | 2026-12-18 | [Elad Gil：2027 年 AI 加速趋势研究](research/ai-tech/2026-12-18_Elad-Gil-2027%E5%B9%B4AI%E5%8A%A0%E9%80%9F%E8%B6%8B%E5%8A%BF%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
-| 2026-12-17 | [Tech Credit 与 AI 时代的工程决策](research/ai-tech/2026-12-17_Boris-Cherny-Tech-Credit%E4%B8%8E%E5%B7%A5%E7%A8%8B%E5%86%B3%E7%AD%96.md) | AI 技术研究 |
 
 ## 社会话题
 
@@ -52,6 +52,7 @@
 
 | 日期 | 文档 |
 | --- | --- |
+| 2026-12-25 | [特斯拉 FSD v15.2 预告：点选车位与车头朝向](vehicle-tech/2026-12-25_Tesla-FSD-v15.2%E7%82%B9%E9%80%89%E6%B3%8A%E8%BD%A6%E4%B8%8E%E8%BD%A6%E5%A4%B4%E6%9C%9D%E5%90%91.md) |
 | 2026-12-24 | [Tesla Cybercab 的能耗标签：176 MPGe 与 200 MPGe 设想](vehicle-tech/2026-12-24_Tesla-Cybercab%E8%83%BD%E8%80%97%E6%A0%87%E7%AD%BE%E4%B8%8E200-MPGe%E8%AE%BE%E6%83%B3.md) |
 | — | [ONOFF下 1拖多的 accmode屏幕控制梳理](vehicle-tech/ONOFF%E4%B8%8B1%E6%8B%96%E5%A4%9A%E7%9A%84accmode%E5%B1%8F%E5%B9%95%E6%8E%A7%E5%88%B6%E6%A2%B3%E7%90%86.md) |
 
