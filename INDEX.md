@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 135 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 136 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 61 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 62 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 36 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 26 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
@@ -20,6 +20,7 @@
 | --- | --- | --- |
 | 2026-12-25 | [特斯拉 FSD v15.2 预告：点选车位与车头朝向](vehicle-tech/2026-12-25_Tesla-FSD-v15.2%E7%82%B9%E9%80%89%E6%B3%8A%E8%BD%A6%E4%B8%8E%E8%BD%A6%E5%A4%B4%E6%9C%9D%E5%90%91.md) | 车载技术 |
 | 2026-12-24 | [Tesla Cybercab 的能耗标签：176 MPGe 与 200 MPGe 设想](vehicle-tech/2026-12-24_Tesla-Cybercab%E8%83%BD%E8%80%97%E6%A0%87%E7%AD%BE%E4%B8%8E200-MPGe%E8%AE%BE%E6%83%B3.md) | 车载技术 |
+| 2026-12-24 | [OpenAI EIM-1 多智能体的目标偏移与人类反馈](research/ai-tech/2026-12-24_OpenAI-EIM-1%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%E7%9A%84%E7%9B%AE%E6%A0%87%E5%81%8F%E7%A7%BB%E4%B8%8E%E4%BA%BA%E7%B1%BB%E5%8F%8D%E9%A6%88.md) | AI 技术研究 |
 | 2026-12-24 | [Boris Cherny 如何使用 Claude Code：云端项目与端到端验收](research/ai-tech/2026-12-24_Boris-Cherny%E7%9A%84Claude-Code%E5%B7%A5%E4%BD%9C%E6%B5%81.md) | AI 技术研究 |
 | 2026-12-23 | [每天 15 分钟的 AI 家庭辅导：用错题和提示记录安排下一课](research/ai-tech/2026-12-23_%E6%AF%8F%E5%A4%A915%E5%88%86%E9%92%9F%E7%9A%84AI%E5%AE%B6%E5%BA%AD%E8%BE%85%E5%AF%BC.md) | AI 技术研究 |
 | 2026-12-22 | [Kimi K3.2 Flash 模型与代理成本研究](research/ai-tech/2026-12-22_Kimi-K3.2-Flash%E6%A8%A1%E5%9E%8B%E4%B8%8E%E4%BB%A3%E7%90%86%E6%88%90%E6%9C%AC%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
@@ -29,7 +30,6 @@
 | 2026-12-20 | [Noam Brown：AI 数学能力是否出现了相变](research/ai-tech/2026-12-20_Noam-Brown-AI%E6%95%B0%E5%AD%A6%E8%83%BD%E5%8A%9B%E7%9B%B8%E5%8F%98.md) | AI 技术研究 |
 | 2026-12-19 | [Neel Nanda 离开 DeepMind：模型能力增长与可解释性研究](research/ai-tech/2026-12-19_Neel-Nanda%E7%A6%BB%E8%81%8C%E4%B8%8EAI%E5%8F%AF%E8%A7%A3%E9%87%8A%E6%80%A7%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
 | 2026-12-19 | [Anthropic 限制 AI 预训练研究与开放生态](research/ai-tech/2026-12-19_Anthropic%E9%99%90%E5%88%B6AI%E9%A2%84%E8%AE%AD%E7%BB%83%E7%A0%94%E7%A9%B6%E4%B8%8E%E5%BC%80%E6%94%BE%E7%94%9F%E6%80%81.md) | AI 技术研究 |
-| 2026-12-18 | [Elad Gil：2027 年 AI 加速趋势研究](research/ai-tech/2026-12-18_Elad-Gil-2027%E5%B9%B4AI%E5%8A%A0%E9%80%9F%E8%B6%8B%E5%8A%BF%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
 
 ## 社会话题
 
