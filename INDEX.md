@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 140 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 141 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 66 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 67 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 36 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 26 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
@@ -19,6 +19,7 @@
 | 日期 | 文档 | 分类 |
 | --- | --- | --- |
 | 2026-12-26 | [Theo 发布 t3os：面向 AI 智能体的 Ubuntu 运行环境](research/ai-tech/2026-12-26_t3os%E9%9D%A2%E5%90%91AI%E6%99%BA%E8%83%BD%E4%BD%93%E7%9A%84Ubuntu%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83.md) | AI 技术研究 |
+| 2026-12-26 | [Grok 3.6T 训练机柜达到额定功率的 91%，这个数字说明什么？](research/ai-tech/2026-12-26_Grok-3.6T%E8%AE%AD%E7%BB%83%E6%9C%BA%E6%9F%9C%E5%8A%9F%E8%80%97%E4%B8%8E%E8%83%BD%E6%95%88%E5%8F%A3%E5%BE%84.md) | AI 技术研究 |
 | 2026-12-26 | [Cuvii 的字体排版笔记：从中英混排到智能体验收](research/ai-tech/2026-12-26_Cuvii%E5%AD%97%E4%BD%93%E6%8E%92%E7%89%88%E4%B8%8EAgent%E9%AA%8C%E6%94%B6.md) | AI 技术研究 |
 | 2026-12-25 | [特斯拉 FSD v15.2 预告：点选车位与车头朝向](vehicle-tech/2026-12-25_Tesla-FSD-v15.2%E7%82%B9%E9%80%89%E6%B3%8A%E8%BD%A6%E4%B8%8E%E8%BD%A6%E5%A4%B4%E6%9C%9D%E5%90%91.md) | 车载技术 |
 | 2026-12-25 | [科研数据处理中 AI 改写的可审计性](research/ai-tech/2026-12-25_%E7%A7%91%E7%A0%94%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E4%B8%ADAI%E6%94%B9%E5%86%99%E7%9A%84%E5%8F%AF%E5%AE%A1%E8%AE%A1%E6%80%A7.md) | AI 技术研究 |
@@ -29,7 +30,6 @@
 | 2026-12-23 | [用 AI 加速经济学研究的两年实验：初稿更快，发表仍慢](research/ai-tech/2026-12-23_Joshua-Gans%E7%94%A8AI%E5%8A%A0%E9%80%9F%E7%BB%8F%E6%B5%8E%E5%AD%A6%E7%A0%94%E7%A9%B6%E7%9A%84%E4%B8%A4%E5%B9%B4%E5%AE%9E%E9%AA%8C.md) | AI 技术研究 |
 | 2026-12-22 | [Kimi K3.2 Flash 模型与代理成本研究](research/ai-tech/2026-12-22_Kimi-K3.2-Flash%E6%A8%A1%E5%9E%8B%E4%B8%8E%E4%BB%A3%E7%90%86%E6%88%90%E6%9C%AC%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
 | 2026-12-22 | [Anthropic 对齐训练与评估方法研究](research/ai-tech/2026-12-22_Anthropic%E5%AF%B9%E9%BD%90%E8%AE%AD%E7%BB%83%E4%B8%8E%E8%AF%84%E4%BC%B0%E6%96%B9%E6%B3%95%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
-| 2026-12-21 | [AI 时代资深程序员的一人公司与 30 天创业实验](research/business/2026-12-21_AI%E6%97%B6%E4%BB%A3%E8%B5%84%E6%B7%B1%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E4%B8%8E30%E5%A4%A9%E5%88%9B%E4%B8%9A%E5%AE%9E%E9%AA%8C.md) | 工作业务研究 |
 
 ## 社会话题
 
