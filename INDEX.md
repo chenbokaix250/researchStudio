@@ -1,6 +1,6 @@
 # Research Studio 文档索引
 
-共收录 141 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 142 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- |
 | [AI 技术研究](research/ai-tech/ai-tech_index.md) | 67 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 36 | Android 架构、工作实践与商业研究 |
-| [投资研究](research/finance/finance_index.md) | 26 | 资产配置、标的跟踪与分析报告 |
+| [投资研究](research/finance/finance_index.md) | 27 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
 | [AI 技术专题](#ai-技术专题) | 6 | 独立 AI 技术专题 |
 | [车载技术](#车载技术) | 3 | 汽车电子与车机技术 |
@@ -18,6 +18,7 @@
 
 | 日期 | 文档 | 分类 |
 | --- | --- | --- |
+| 2026-12-26 | [中国大陆前十个月净买入约 119 亿美元美股，美债持仓为何不能直接对照？](research/finance/2026-12-26_%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E7%BE%8E%E8%82%A1%E5%87%80%E4%B9%B0%E5%85%A5%E4%B8%8E%E7%BE%8E%E5%80%BA%E6%8C%81%E4%BB%93%E7%9A%84TIC%E5%8F%A3%E5%BE%84.md) | 投资研究 |
 | 2026-12-26 | [Theo 发布 t3os：面向 AI 智能体的 Ubuntu 运行环境](research/ai-tech/2026-12-26_t3os%E9%9D%A2%E5%90%91AI%E6%99%BA%E8%83%BD%E4%BD%93%E7%9A%84Ubuntu%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83.md) | AI 技术研究 |
 | 2026-12-26 | [Grok 3.6T 训练机柜达到额定功率的 91%，这个数字说明什么？](research/ai-tech/2026-12-26_Grok-3.6T%E8%AE%AD%E7%BB%83%E6%9C%BA%E6%9F%9C%E5%8A%9F%E8%80%97%E4%B8%8E%E8%83%BD%E6%95%88%E5%8F%A3%E5%BE%84.md) | AI 技术研究 |
 | 2026-12-26 | [Cuvii 的字体排版笔记：从中英混排到智能体验收](research/ai-tech/2026-12-26_Cuvii%E5%AD%97%E4%BD%93%E6%8E%92%E7%89%88%E4%B8%8EAgent%E9%AA%8C%E6%94%B6.md) | AI 技术研究 |
@@ -29,7 +30,6 @@
 | 2026-12-23 | [每天 15 分钟的 AI 家庭辅导：用错题和提示记录安排下一课](research/ai-tech/2026-12-23_%E6%AF%8F%E5%A4%A915%E5%88%86%E9%92%9F%E7%9A%84AI%E5%AE%B6%E5%BA%AD%E8%BE%85%E5%AF%BC.md) | AI 技术研究 |
 | 2026-12-23 | [用 AI 加速经济学研究的两年实验：初稿更快，发表仍慢](research/ai-tech/2026-12-23_Joshua-Gans%E7%94%A8AI%E5%8A%A0%E9%80%9F%E7%BB%8F%E6%B5%8E%E5%AD%A6%E7%A0%94%E7%A9%B6%E7%9A%84%E4%B8%A4%E5%B9%B4%E5%AE%9E%E9%AA%8C.md) | AI 技术研究 |
 | 2026-12-22 | [Kimi K3.2 Flash 模型与代理成本研究](research/ai-tech/2026-12-22_Kimi-K3.2-Flash%E6%A8%A1%E5%9E%8B%E4%B8%8E%E4%BB%A3%E7%90%86%E6%88%90%E6%9C%AC%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
-| 2026-12-22 | [Anthropic 对齐训练与评估方法研究](research/ai-tech/2026-12-22_Anthropic%E5%AF%B9%E9%BD%90%E8%AE%AD%E7%BB%83%E4%B8%8E%E8%AF%84%E4%BC%B0%E6%96%B9%E6%B3%95%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
 
 ## 社会话题
 
