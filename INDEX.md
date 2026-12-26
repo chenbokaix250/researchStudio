@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 139 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 140 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 65 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 66 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 36 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 26 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
@@ -26,10 +26,10 @@
 | 2026-12-24 | [OpenAI EIM-1 多智能体的目标偏移与人类反馈](research/ai-tech/2026-12-24_OpenAI-EIM-1%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%E7%9A%84%E7%9B%AE%E6%A0%87%E5%81%8F%E7%A7%BB%E4%B8%8E%E4%BA%BA%E7%B1%BB%E5%8F%8D%E9%A6%88.md) | AI 技术研究 |
 | 2026-12-24 | [Boris Cherny 如何使用 Claude Code：云端项目与端到端验收](research/ai-tech/2026-12-24_Boris-Cherny%E7%9A%84Claude-Code%E5%B7%A5%E4%BD%9C%E6%B5%81.md) | AI 技术研究 |
 | 2026-12-23 | [每天 15 分钟的 AI 家庭辅导：用错题和提示记录安排下一课](research/ai-tech/2026-12-23_%E6%AF%8F%E5%A4%A915%E5%88%86%E9%92%9F%E7%9A%84AI%E5%AE%B6%E5%BA%AD%E8%BE%85%E5%AF%BC.md) | AI 技术研究 |
+| 2026-12-23 | [用 AI 加速经济学研究的两年实验：初稿更快，发表仍慢](research/ai-tech/2026-12-23_Joshua-Gans%E7%94%A8AI%E5%8A%A0%E9%80%9F%E7%BB%8F%E6%B5%8E%E5%AD%A6%E7%A0%94%E7%A9%B6%E7%9A%84%E4%B8%A4%E5%B9%B4%E5%AE%9E%E9%AA%8C.md) | AI 技术研究 |
 | 2026-12-22 | [Kimi K3.2 Flash 模型与代理成本研究](research/ai-tech/2026-12-22_Kimi-K3.2-Flash%E6%A8%A1%E5%9E%8B%E4%B8%8E%E4%BB%A3%E7%90%86%E6%88%90%E6%9C%AC%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
 | 2026-12-22 | [Anthropic 对齐训练与评估方法研究](research/ai-tech/2026-12-22_Anthropic%E5%AF%B9%E9%BD%90%E8%AE%AD%E7%BB%83%E4%B8%8E%E8%AF%84%E4%BC%B0%E6%96%B9%E6%B3%95%E7%A0%94%E7%A9%B6.md) | AI 技术研究 |
 | 2026-12-21 | [AI 时代资深程序员的一人公司与 30 天创业实验](research/business/2026-12-21_AI%E6%97%B6%E4%BB%A3%E8%B5%84%E6%B7%B1%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E4%B8%8E30%E5%A4%A9%E5%88%9B%E4%B8%9A%E5%AE%9E%E9%AA%8C.md) | 工作业务研究 |
-| 2026-12-21 | [Google 年度 AI 指南：70 条技巧与提示词](research/ai-tech/2026-12-21_Google-2026%E5%B9%B4AI%E6%8A%80%E5%B7%A7%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D.md) | AI 技术研究 |
 
 ## 社会话题
 
