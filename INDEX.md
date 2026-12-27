@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 144 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 145 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 68 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 69 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 36 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 28 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
@@ -21,6 +21,7 @@
 | 2026-12-27 | [Google Antigravity 把远程智能体接到 Cloud Run，从对话发布 Web 应用](research/ai-tech/2026-12-27_Antigravity%E8%BF%9C%E7%A8%8B%E6%99%BA%E8%83%BD%E4%BD%93%E9%83%A8%E7%BD%B2Cloud-Run.md) | AI 技术研究 |
 | 2026-12-26 | [中国大陆前十个月净买入约 119 亿美元美股，美债持仓为何不能直接对照？](research/finance/2026-12-26_%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E7%BE%8E%E8%82%A1%E5%87%80%E4%B9%B0%E5%85%A5%E4%B8%8E%E7%BE%8E%E5%80%BA%E6%8C%81%E4%BB%93%E7%9A%84TIC%E5%8F%A3%E5%BE%84.md) | 投资研究 |
 | 2026-12-26 | [Theo 发布 t3os：面向 AI 智能体的 Ubuntu 运行环境](research/ai-tech/2026-12-26_t3os%E9%9D%A2%E5%90%91AI%E6%99%BA%E8%83%BD%E4%BD%93%E7%9A%84Ubuntu%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83.md) | AI 技术研究 |
+| 2026-12-26 | [NVIDIA 的基础模型与行业后训练分工](research/ai-tech/2026-12-26_NVIDIA%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E4%B8%8E%E8%A1%8C%E4%B8%9A%E5%90%8E%E8%AE%AD%E7%BB%83%E5%88%86%E5%B7%A5.md) | AI 技术研究 |
 | 2026-12-26 | [Grok 3.6T 训练机柜达到额定功率的 91%，这个数字说明什么？](research/ai-tech/2026-12-26_Grok-3.6T%E8%AE%AD%E7%BB%83%E6%9C%BA%E6%9F%9C%E5%8A%9F%E8%80%97%E4%B8%8E%E8%83%BD%E6%95%88%E5%8F%A3%E5%BE%84.md) | AI 技术研究 |
 | 2026-12-26 | [Cuvii 的字体排版笔记：从中英混排到智能体验收](research/ai-tech/2026-12-26_Cuvii%E5%AD%97%E4%BD%93%E6%8E%92%E7%89%88%E4%B8%8EAgent%E9%AA%8C%E6%94%B6.md) | AI 技术研究 |
 | 2026-12-25 | [特斯拉 FSD v15.2 预告：点选车位与车头朝向](vehicle-tech/2026-12-25_Tesla-FSD-v15.2%E7%82%B9%E9%80%89%E6%B3%8A%E8%BD%A6%E4%B8%8E%E8%BD%A6%E5%A4%B4%E6%9C%9D%E5%90%91.md) | 车载技术 |
@@ -29,7 +30,6 @@
 | 2026-12-24 | [OpenAI EIM-1 多智能体的目标偏移与人类反馈](research/ai-tech/2026-12-24_OpenAI-EIM-1%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%E7%9A%84%E7%9B%AE%E6%A0%87%E5%81%8F%E7%A7%BB%E4%B8%8E%E4%BA%BA%E7%B1%BB%E5%8F%8D%E9%A6%88.md) | AI 技术研究 |
 | 2026-12-24 | [Boris Cherny 如何使用 Claude Code：云端项目与端到端验收](research/ai-tech/2026-12-24_Boris-Cherny%E7%9A%84Claude-Code%E5%B7%A5%E4%BD%9C%E6%B5%81.md) | AI 技术研究 |
 | 2026-12-23 | [每天 15 分钟的 AI 家庭辅导：用错题和提示记录安排下一课](research/ai-tech/2026-12-23_%E6%AF%8F%E5%A4%A915%E5%88%86%E9%92%9F%E7%9A%84AI%E5%AE%B6%E5%BA%AD%E8%BE%85%E5%AF%BC.md) | AI 技术研究 |
-| 2026-12-23 | [用 AI 加速经济学研究的两年实验：初稿更快，发表仍慢](research/ai-tech/2026-12-23_Joshua-Gans%E7%94%A8AI%E5%8A%A0%E9%80%9F%E7%BB%8F%E6%B5%8E%E5%AD%A6%E7%A0%94%E7%A9%B6%E7%9A%84%E4%B8%A4%E5%B9%B4%E5%AE%9E%E9%AA%8C.md) | AI 技术研究 |
 
 ## 社会话题
 
