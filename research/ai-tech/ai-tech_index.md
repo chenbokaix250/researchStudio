@@ -2,12 +2,13 @@
 
 AI Agent、大模型、知识库与工程实践
 
-共 69 篇文档，按日期倒序排列。
+共 70 篇文档，按日期倒序排列。
 
 [返回总索引](../../INDEX.md)
 
 | 日期 | 文档 |
 | --- | --- |
+| 2026-12-27 | [SK hynix 提前量产 8 层 HBM4E：先供客户验证，规模出货时间待定](2026-12-27_SK-hynix-8%E5%B1%82HBM4E%E6%97%A9%E6%9C%9F%E9%87%8F%E4%BA%A7%E4%B8%8E%E5%AE%A2%E6%88%B7%E9%AA%8C%E8%AF%81.md) |
 | 2026-12-27 | [Google Antigravity 把远程智能体接到 Cloud Run，从对话发布 Web 应用](2026-12-27_Antigravity%E8%BF%9C%E7%A8%8B%E6%99%BA%E8%83%BD%E4%BD%93%E9%83%A8%E7%BD%B2Cloud-Run.md) |
 | 2026-12-26 | [Theo 发布 t3os：面向 AI 智能体的 Ubuntu 运行环境](2026-12-26_t3os%E9%9D%A2%E5%90%91AI%E6%99%BA%E8%83%BD%E4%BD%93%E7%9A%84Ubuntu%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83.md) |
 | 2026-12-26 | [NVIDIA 的基础模型与行业后训练分工](2026-12-26_NVIDIA%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E4%B8%8E%E8%A1%8C%E4%B8%9A%E5%90%8E%E8%AE%AD%E7%BB%83%E5%88%86%E5%B7%A5.md) |
