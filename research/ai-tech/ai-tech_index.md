@@ -2,12 +2,13 @@
 
 AI Agent、大模型、知识库与工程实践
 
-共 67 篇文档，按日期倒序排列。
+共 68 篇文档，按日期倒序排列。
 
 [返回总索引](../../INDEX.md)
 
 | 日期 | 文档 |
 | --- | --- |
+| 2026-12-27 | [Google Antigravity 把远程智能体接到 Cloud Run，从对话发布 Web 应用](2026-12-27_Antigravity%E8%BF%9C%E7%A8%8B%E6%99%BA%E8%83%BD%E4%BD%93%E9%83%A8%E7%BD%B2Cloud-Run.md) |
 | 2026-12-26 | [Theo 发布 t3os：面向 AI 智能体的 Ubuntu 运行环境](2026-12-26_t3os%E9%9D%A2%E5%90%91AI%E6%99%BA%E8%83%BD%E4%BD%93%E7%9A%84Ubuntu%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83.md) |
 | 2026-12-26 | [Grok 3.6T 训练机柜达到额定功率的 91%，这个数字说明什么？](2026-12-26_Grok-3.6T%E8%AE%AD%E7%BB%83%E6%9C%BA%E6%9F%9C%E5%8A%9F%E8%80%97%E4%B8%8E%E8%83%BD%E6%95%88%E5%8F%A3%E5%BE%84.md) |
 | 2026-12-26 | [Cuvii 的字体排版笔记：从中英混排到智能体验收](2026-12-26_Cuvii%E5%AD%97%E4%BD%93%E6%8E%92%E7%89%88%E4%B8%8EAgent%E9%AA%8C%E6%94%B6.md) |
