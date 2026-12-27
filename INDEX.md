@@ -1,6 +1,6 @@
 # Research Studio 文档索引
 
-共收录 145 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 146 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- |
 | [AI 技术研究](research/ai-tech/ai-tech_index.md) | 69 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 36 | Android 架构、工作实践与商业研究 |
-| [投资研究](research/finance/finance_index.md) | 28 | 资产配置、标的跟踪与分析报告 |
+| [投资研究](research/finance/finance_index.md) | 29 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
 | [AI 技术专题](#ai-技术专题) | 6 | 独立 AI 技术专题 |
 | [车载技术](#车载技术) | 3 | 汽车电子与车机技术 |
@@ -18,6 +18,7 @@
 
 | 日期 | 文档 | 分类 |
 | --- | --- | --- |
+| 2026-12-27 | [美国信息业招聘回升：10 月招聘率 4.1% 和 3.9% 各是什么口径？](research/finance/2026-12-27_%E7%BE%8E%E5%9B%BD%E4%BF%A1%E6%81%AF%E4%B8%9A%E6%8B%9B%E8%81%98%E5%9B%9E%E5%8D%87%E4%B8%8EJOLTS%E5%AD%A3%E8%B0%83%E5%8F%A3%E5%BE%84.md) | 投资研究 |
 | 2026-12-27 | [Google Antigravity 把远程智能体接到 Cloud Run，从对话发布 Web 应用](research/ai-tech/2026-12-27_Antigravity%E8%BF%9C%E7%A8%8B%E6%99%BA%E8%83%BD%E4%BD%93%E9%83%A8%E7%BD%B2Cloud-Run.md) | AI 技术研究 |
 | 2026-12-26 | [中国大陆前十个月净买入约 119 亿美元美股，美债持仓为何不能直接对照？](research/finance/2026-12-26_%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E7%BE%8E%E8%82%A1%E5%87%80%E4%B9%B0%E5%85%A5%E4%B8%8E%E7%BE%8E%E5%80%BA%E6%8C%81%E4%BB%93%E7%9A%84TIC%E5%8F%A3%E5%BE%84.md) | 投资研究 |
 | 2026-12-26 | [Theo 发布 t3os：面向 AI 智能体的 Ubuntu 运行环境](research/ai-tech/2026-12-26_t3os%E9%9D%A2%E5%90%91AI%E6%99%BA%E8%83%BD%E4%BD%93%E7%9A%84Ubuntu%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83.md) | AI 技术研究 |
@@ -29,7 +30,6 @@
 | 2026-12-24 | [Tesla Cybercab 的能耗标签：176 MPGe 与 200 MPGe 设想](vehicle-tech/2026-12-24_Tesla-Cybercab%E8%83%BD%E8%80%97%E6%A0%87%E7%AD%BE%E4%B8%8E200-MPGe%E8%AE%BE%E6%83%B3.md) | 车载技术 |
 | 2026-12-24 | [OpenAI EIM-1 多智能体的目标偏移与人类反馈](research/ai-tech/2026-12-24_OpenAI-EIM-1%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%E7%9A%84%E7%9B%AE%E6%A0%87%E5%81%8F%E7%A7%BB%E4%B8%8E%E4%BA%BA%E7%B1%BB%E5%8F%8D%E9%A6%88.md) | AI 技术研究 |
 | 2026-12-24 | [Boris Cherny 如何使用 Claude Code：云端项目与端到端验收](research/ai-tech/2026-12-24_Boris-Cherny%E7%9A%84Claude-Code%E5%B7%A5%E4%BD%9C%E6%B5%81.md) | AI 技术研究 |
-| 2026-12-23 | [每天 15 分钟的 AI 家庭辅导：用错题和提示记录安排下一课](research/ai-tech/2026-12-23_%E6%AF%8F%E5%A4%A915%E5%88%86%E9%92%9F%E7%9A%84AI%E5%AE%B6%E5%BA%AD%E8%BE%85%E5%AF%BC.md) | AI 技术研究 |
 
 ## 社会话题
 
