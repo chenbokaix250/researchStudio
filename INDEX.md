@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 148 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 149 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 71 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 72 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 36 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 29 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
@@ -19,6 +19,7 @@
 | 日期 | 文档 | 分类 |
 | --- | --- | --- |
 | 2026-12-27 | [美国信息业招聘回升：10 月招聘率 4.1% 和 3.9% 各是什么口径？](research/finance/2026-12-27_%E7%BE%8E%E5%9B%BD%E4%BF%A1%E6%81%AF%E4%B8%9A%E6%8B%9B%E8%81%98%E5%9B%9E%E5%8D%87%E4%B8%8EJOLTS%E5%AD%A3%E8%B0%83%E5%8F%A3%E5%BE%84.md) | 投资研究 |
+| 2026-12-27 | [Starlink 与 Amazon Leo 的在轨卫星相差约 25 倍，这个数字怎么读？](research/ai-tech/2026-12-27_Starlink%E4%B8%8EAmazon-Leo%E5%9C%A8%E8%BD%A8%E5%8D%AB%E6%98%9F%E7%BB%9F%E8%AE%A1%E5%8F%A3%E5%BE%84.md) | AI 技术研究 |
 | 2026-12-27 | [SK hynix 提前量产 8 层 HBM4E：先供客户验证，规模出货时间待定](research/ai-tech/2026-12-27_SK-hynix-8%E5%B1%82HBM4E%E6%97%A9%E6%9C%9F%E9%87%8F%E4%BA%A7%E4%B8%8E%E5%AE%A2%E6%88%B7%E9%AA%8C%E8%AF%81.md) | AI 技术研究 |
 | 2026-12-27 | [Google Antigravity 把远程智能体接到 Cloud Run，从对话发布 Web 应用](research/ai-tech/2026-12-27_Antigravity%E8%BF%9C%E7%A8%8B%E6%99%BA%E8%83%BD%E4%BD%93%E9%83%A8%E7%BD%B2Cloud-Run.md) | AI 技术研究 |
 | 2026-12-27 | [AI 编程如何把检查前置：修复后，验证新增检查能抓住旧错误](research/ai-tech/2026-12-27_AI%E7%BC%96%E7%A8%8B%E6%A3%80%E6%9F%A5%E5%89%8D%E7%BD%AE%E4%B8%8E%E5%9B%9E%E5%BD%92%E9%AA%8C%E8%AF%81.md) | AI 技术研究 |
@@ -29,7 +30,6 @@
 | 2026-12-26 | [Cuvii 的字体排版笔记：从中英混排到智能体验收](research/ai-tech/2026-12-26_Cuvii%E5%AD%97%E4%BD%93%E6%8E%92%E7%89%88%E4%B8%8EAgent%E9%AA%8C%E6%94%B6.md) | AI 技术研究 |
 | 2026-12-25 | [特斯拉 FSD v15.2 预告：点选车位与车头朝向](vehicle-tech/2026-12-25_Tesla-FSD-v15.2%E7%82%B9%E9%80%89%E6%B3%8A%E8%BD%A6%E4%B8%8E%E8%BD%A6%E5%A4%B4%E6%9C%9D%E5%90%91.md) | 车载技术 |
 | 2026-12-25 | [科研数据处理中 AI 改写的可审计性](research/ai-tech/2026-12-25_%E7%A7%91%E7%A0%94%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E4%B8%ADAI%E6%94%B9%E5%86%99%E7%9A%84%E5%8F%AF%E5%AE%A1%E8%AE%A1%E6%80%A7.md) | AI 技术研究 |
-| 2026-12-24 | [Tesla Cybercab 的能耗标签：176 MPGe 与 200 MPGe 设想](vehicle-tech/2026-12-24_Tesla-Cybercab%E8%83%BD%E8%80%97%E6%A0%87%E7%AD%BE%E4%B8%8E200-MPGe%E8%AE%BE%E6%83%B3.md) | 车载技术 |
 
 ## 社会话题
 

@@ -2,12 +2,13 @@
 
 AI Agent、大模型、知识库与工程实践
 
-共 71 篇文档，按日期倒序排列。
+共 72 篇文档，按日期倒序排列。
 
 [返回总索引](../../INDEX.md)
 
 | 日期 | 文档 |
 | --- | --- |
+| 2026-12-27 | [Starlink 与 Amazon Leo 的在轨卫星相差约 25 倍，这个数字怎么读？](2026-12-27_Starlink%E4%B8%8EAmazon-Leo%E5%9C%A8%E8%BD%A8%E5%8D%AB%E6%98%9F%E7%BB%9F%E8%AE%A1%E5%8F%A3%E5%BE%84.md) |
 | 2026-12-27 | [SK hynix 提前量产 8 层 HBM4E：先供客户验证，规模出货时间待定](2026-12-27_SK-hynix-8%E5%B1%82HBM4E%E6%97%A9%E6%9C%9F%E9%87%8F%E4%BA%A7%E4%B8%8E%E5%AE%A2%E6%88%B7%E9%AA%8C%E8%AF%81.md) |
 | 2026-12-27 | [Google Antigravity 把远程智能体接到 Cloud Run，从对话发布 Web 应用](2026-12-27_Antigravity%E8%BF%9C%E7%A8%8B%E6%99%BA%E8%83%BD%E4%BD%93%E9%83%A8%E7%BD%B2Cloud-Run.md) |
 | 2026-12-27 | [AI 编程如何把检查前置：修复后，验证新增检查能抓住旧错误](2026-12-27_AI%E7%BC%96%E7%A8%8B%E6%A3%80%E6%9F%A5%E5%89%8D%E7%BD%AE%E4%B8%8E%E5%9B%9E%E5%BD%92%E9%AA%8C%E8%AF%81.md) |
