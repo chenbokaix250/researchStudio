@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 153 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 154 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 74 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 75 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 36 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 31 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
@@ -20,6 +20,7 @@
 | --- | --- | --- |
 | 2026-12-28 | [特朗普称不签先进 AI 芯片出口管制法案，国会文本将如何推进？](research/ai-tech/2026-12-28_%E7%BE%8E%E5%9B%BD%E5%85%88%E8%BF%9BAI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E4%B8%8E%E6%97%A0%E7%AD%BE%E7%BD%B2%E7%94%9F%E6%95%88.md) | AI 技术研究 |
 | 2026-12-28 | [Hacker News 的单机架构与爬虫流量](research/ai-tech/2026-12-28_Hacker-News%E5%8D%95%E6%9C%BA%E6%9E%B6%E6%9E%84%E4%B8%8E%E7%88%AC%E8%99%AB%E6%B5%81%E9%87%8F.md) | AI 技术研究 |
+| 2026-12-28 | [让 AI 编程智能体列出设计取舍，有什么用？宝玉的 16 次试跑](research/ai-tech/2026-12-28_AI%E7%BC%96%E7%A8%8B%E8%AE%BE%E8%AE%A1%E5%8F%96%E8%88%8D%E6%B8%85%E5%8D%95%E5%AE%9E%E6%B5%8B.md) | AI 技术研究 |
 | 2026-12-27 | [美国信息业招聘回升：10 月招聘率 4.1% 和 3.9% 各是什么口径？](research/finance/2026-12-27_%E7%BE%8E%E5%9B%BD%E4%BF%A1%E6%81%AF%E4%B8%9A%E6%8B%9B%E8%81%98%E5%9B%9E%E5%8D%87%E4%B8%8EJOLTS%E5%AD%A3%E8%B0%83%E5%8F%A3%E5%BE%84.md) | 投资研究 |
 | 2026-12-27 | [Starlink 与 Amazon Leo 的在轨卫星相差约 25 倍，这个数字怎么读？](research/ai-tech/2026-12-27_Starlink%E4%B8%8EAmazon-Leo%E5%9C%A8%E8%BD%A8%E5%8D%AB%E6%98%9F%E7%BB%9F%E8%AE%A1%E5%8F%A3%E5%BE%84.md) | AI 技术研究 |
 | 2026-12-27 | [SK hynix 提前量产 8 层 HBM4E：先供客户验证，规模出货时间待定](research/ai-tech/2026-12-27_SK-hynix-8%E5%B1%82HBM4E%E6%97%A9%E6%9C%9F%E9%87%8F%E4%BA%A7%E4%B8%8E%E5%AE%A2%E6%88%B7%E9%AA%8C%E8%AF%81.md) | AI 技术研究 |
@@ -29,7 +30,6 @@
 | 2026-12-26 | [Theo 发布 t3os：面向 AI 智能体的 Ubuntu 运行环境](research/ai-tech/2026-12-26_t3os%E9%9D%A2%E5%90%91AI%E6%99%BA%E8%83%BD%E4%BD%93%E7%9A%84Ubuntu%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83.md) | AI 技术研究 |
 | 2026-12-26 | [NVIDIA 的基础模型与行业后训练分工](research/ai-tech/2026-12-26_NVIDIA%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E4%B8%8E%E8%A1%8C%E4%B8%9A%E5%90%8E%E8%AE%AD%E7%BB%83%E5%88%86%E5%B7%A5.md) | AI 技术研究 |
 | 2026-12-26 | [Grok 3.6T 训练机柜达到额定功率的 91%，这个数字说明什么？](research/ai-tech/2026-12-26_Grok-3.6T%E8%AE%AD%E7%BB%83%E6%9C%BA%E6%9F%9C%E5%8A%9F%E8%80%97%E4%B8%8E%E8%83%BD%E6%95%88%E5%8F%A3%E5%BE%84.md) | AI 技术研究 |
-| 2026-12-26 | [Cuvii 的字体排版笔记：从中英混排到智能体验收](research/ai-tech/2026-12-26_Cuvii%E5%AD%97%E4%BD%93%E6%8E%92%E7%89%88%E4%B8%8EAgent%E9%AA%8C%E6%94%B6.md) | AI 技术研究 |
 
 ## 社会话题
 
