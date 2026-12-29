@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 158 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 159 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 79 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 80 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 36 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 31 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
@@ -18,6 +18,7 @@
 
 | 日期 | 文档 | 分类 |
 | --- | --- | --- |
+| 2026-12-29 | [T3 Code 与 ACP 接入的维护边界](research/ai-tech/2026-12-29_T3-Code%E4%B8%8EACP%E6%8E%A5%E5%85%A5%E7%BB%B4%E6%8A%A4.md) | AI 技术研究 |
 | 2026-12-29 | [Codex Cloud 支持 iPhone 和 iPad 实时预览，原生安装仍需 Xcode](research/ai-tech/2026-12-29_Codex-Cloud%E7%9A%84iPhone%E4%B8%8EiPad%E5%AE%9E%E6%97%B6%E9%A2%84%E8%A7%88.md) | AI 技术研究 |
 | 2026-12-28 | [特朗普称不签先进 AI 芯片出口管制法案，国会文本将如何推进？](research/ai-tech/2026-12-28_%E7%BE%8E%E5%9B%BD%E5%85%88%E8%BF%9BAI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E4%B8%8E%E6%97%A0%E7%AD%BE%E7%BD%B2%E7%94%9F%E6%95%88.md) | AI 技术研究 |
 | 2026-12-28 | [Hacker News 的单机架构与爬虫流量](research/ai-tech/2026-12-28_Hacker-News%E5%8D%95%E6%9C%BA%E6%9E%B6%E6%9E%84%E4%B8%8E%E7%88%AC%E8%99%AB%E6%B5%81%E9%87%8F.md) | AI 技术研究 |
@@ -29,7 +30,6 @@
 | 2026-12-27 | [Starlink 与 Amazon Leo 的在轨卫星相差约 25 倍，这个数字怎么读？](research/ai-tech/2026-12-27_Starlink%E4%B8%8EAmazon-Leo%E5%9C%A8%E8%BD%A8%E5%8D%AB%E6%98%9F%E7%BB%9F%E8%AE%A1%E5%8F%A3%E5%BE%84.md) | AI 技术研究 |
 | 2026-12-27 | [SK hynix 提前量产 8 层 HBM4E：先供客户验证，规模出货时间待定](research/ai-tech/2026-12-27_SK-hynix-8%E5%B1%82HBM4E%E6%97%A9%E6%9C%9F%E9%87%8F%E4%BA%A7%E4%B8%8E%E5%AE%A2%E6%88%B7%E9%AA%8C%E8%AF%81.md) | AI 技术研究 |
 | 2026-12-27 | [Google Antigravity 把远程智能体接到 Cloud Run，从对话发布 Web 应用](research/ai-tech/2026-12-27_Antigravity%E8%BF%9C%E7%A8%8B%E6%99%BA%E8%83%BD%E4%BD%93%E9%83%A8%E7%BD%B2Cloud-Run.md) | AI 技术研究 |
-| 2026-12-27 | [AI 编程如何把检查前置：修复后，验证新增检查能抓住旧错误](research/ai-tech/2026-12-27_AI%E7%BC%96%E7%A8%8B%E6%A3%80%E6%9F%A5%E5%89%8D%E7%BD%AE%E4%B8%8E%E5%9B%9E%E5%BD%92%E9%AA%8C%E8%AF%81.md) | AI 技术研究 |
 
 ## 社会话题
 
