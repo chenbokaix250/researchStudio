@@ -2,13 +2,14 @@
 
 AI Agent、大模型、知识库与工程实践
 
-共 80 篇文档，按日期倒序排列。
+共 81 篇文档，按日期倒序排列。
 
 [返回总索引](../../INDEX.md)
 
 | 日期 | 文档 |
 | --- | --- |
 | 2026-12-29 | [T3 Code 与 ACP 接入的维护边界](2026-12-29_T3-Code%E4%B8%8EACP%E6%8E%A5%E5%85%A5%E7%BB%B4%E6%8A%A4.md) |
+| 2026-12-29 | [SpaceX 申请部署 Lunarlink：605 颗卫星如何连接月面与地球](2026-12-29_SpaceX%E6%9C%88%E7%90%83%E9%80%9A%E4%BF%A1%E7%BD%91%E7%BB%9CLunarlink%E7%94%B3%E8%AF%B7.md) |
 | 2026-12-29 | [Codex Cloud 支持 iPhone 和 iPad 实时预览，原生安装仍需 Xcode](2026-12-29_Codex-Cloud%E7%9A%84iPhone%E4%B8%8EiPad%E5%AE%9E%E6%97%B6%E9%A2%84%E8%A7%88.md) |
 | 2026-12-28 | [特朗普称不签先进 AI 芯片出口管制法案，国会文本将如何推进？](2026-12-28_%E7%BE%8E%E5%9B%BD%E5%85%88%E8%BF%9BAI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E4%B8%8E%E6%97%A0%E7%AD%BE%E7%BD%B2%E7%94%9F%E6%95%88.md) |
 | 2026-12-28 | [Hacker News 的单机架构与爬虫流量](2026-12-28_Hacker-News%E5%8D%95%E6%9C%BA%E6%9E%B6%E6%9E%84%E4%B8%8E%E7%88%AC%E8%99%AB%E6%B5%81%E9%87%8F.md) |

@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 162 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 163 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 80 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 81 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 36 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 34 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
@@ -22,6 +22,7 @@
 | 2026-12-29 | [京东据报洽谈入股巴西零售商 Magazine Luiza，交易条件尚未披露](research/finance/2026-12-29_%E4%BA%AC%E4%B8%9C%E6%B4%BD%E8%B0%88%E5%85%A5%E8%82%A1%E5%B7%B4%E8%A5%BFMagazine-Luiza.md) | 投资研究 |
 | 2026-12-29 | [NEXTDC 拒绝数据中心资产换股方案：19.9% 权益与控制权是两回事](research/finance/2026-12-29_NEXTDC%E6%8B%92%E7%BB%9D%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E8%B5%84%E4%BA%A7%E6%8D%A2%E8%82%A1%E6%96%B9%E6%A1%88.md) | 投资研究 |
 | 2026-12-29 | [T3 Code 与 ACP 接入的维护边界](research/ai-tech/2026-12-29_T3-Code%E4%B8%8EACP%E6%8E%A5%E5%85%A5%E7%BB%B4%E6%8A%A4.md) | AI 技术研究 |
+| 2026-12-29 | [SpaceX 申请部署 Lunarlink：605 颗卫星如何连接月面与地球](research/ai-tech/2026-12-29_SpaceX%E6%9C%88%E7%90%83%E9%80%9A%E4%BF%A1%E7%BD%91%E7%BB%9CLunarlink%E7%94%B3%E8%AF%B7.md) | AI 技术研究 |
 | 2026-12-29 | [Codex Cloud 支持 iPhone 和 iPad 实时预览，原生安装仍需 Xcode](research/ai-tech/2026-12-29_Codex-Cloud%E7%9A%84iPhone%E4%B8%8EiPad%E5%AE%9E%E6%97%B6%E9%A2%84%E8%A7%88.md) | AI 技术研究 |
 | 2026-12-28 | [特朗普称不签先进 AI 芯片出口管制法案，国会文本将如何推进？](research/ai-tech/2026-12-28_%E7%BE%8E%E5%9B%BD%E5%85%88%E8%BF%9BAI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E4%B8%8E%E6%97%A0%E7%AD%BE%E7%BD%B2%E7%94%9F%E6%95%88.md) | AI 技术研究 |
 | 2026-12-28 | [Hacker News 的单机架构与爬虫流量](research/ai-tech/2026-12-28_Hacker-News%E5%8D%95%E6%9C%BA%E6%9E%B6%E6%9E%84%E4%B8%8E%E7%88%AC%E8%99%AB%E6%B5%81%E9%87%8F.md) | AI 技术研究 |
@@ -29,7 +30,6 @@
 | 2026-12-28 | [ChatGPT 广告能覆盖免费用户的成本吗？OpenAI 的 2027 年预期](research/ai-tech/2026-12-28_ChatGPT%E5%B9%BF%E5%91%8A%E4%B8%8E%E5%85%8D%E8%B4%B9%E7%94%A8%E6%88%B7%E6%88%90%E6%9C%AC.md) | AI 技术研究 |
 | 2026-12-28 | [Bret Taylor 谈企业 AI 智能体：为什么客服可能成为新的客户入口](research/ai-tech/2026-12-28_Bret-Taylor%E8%B0%88%E4%BC%81%E4%B8%9AAI%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8E%E5%AE%A2%E6%88%B7%E5%85%A5%E5%8F%A3.md) | AI 技术研究 |
 | 2026-12-28 | [让 AI 编程智能体列出设计取舍，有什么用？宝玉的 16 次试跑](research/ai-tech/2026-12-28_AI%E7%BC%96%E7%A8%8B%E8%AE%BE%E8%AE%A1%E5%8F%96%E8%88%8D%E6%B8%85%E5%8D%95%E5%AE%9E%E6%B5%8B.md) | AI 技术研究 |
-| 2026-12-27 | [美国信息业招聘回升：10 月招聘率 4.1% 和 3.9% 各是什么口径？](research/finance/2026-12-27_%E7%BE%8E%E5%9B%BD%E4%BF%A1%E6%81%AF%E4%B8%9A%E6%8B%9B%E8%81%98%E5%9B%9E%E5%8D%87%E4%B8%8EJOLTS%E5%AD%A3%E8%B0%83%E5%8F%A3%E5%BE%84.md) | 投资研究 |
 
 ## 社会话题
 
