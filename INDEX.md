@@ -1,6 +1,6 @@
 # Research Studio 文档索引
 
-共收录 163 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 164 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
@@ -11,13 +11,14 @@
 | [投资研究](research/finance/finance_index.md) | 34 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
 | [AI 技术专题](#ai-技术专题) | 6 | 独立 AI 技术专题 |
-| [车载技术](#车载技术) | 3 | 汽车电子与车机技术 |
+| [车载技术](#车载技术) | 4 | 汽车电子与车机技术 |
 | [独立及其他研究](#独立及其他研究) | 2 | 跨领域研究报告 |
 
 ## 最新文章
 
 | 日期 | 文档 | 分类 |
 | --- | --- | --- |
+| 2026-12-29 | [特斯拉电子门把手调查扩大至约 370 万辆：12V 失电如何影响重新进入](vehicle-tech/2026-12-29_%E7%89%B9%E6%96%AF%E6%8B%89%E7%94%B5%E5%AD%90%E9%97%A8%E6%8A%8A%E6%89%8B%E4%BD%8E%E5%8E%8B%E5%A4%B1%E6%95%88%E8%B0%83%E6%9F%A5%E6%89%A9%E5%A4%A7.md) | 车载技术 |
 | 2026-12-29 | [集邦咨询预计 2027 年一季度 DRAM 涨幅收窄，NAND 合约价转跌](research/finance/2026-12-29_%E9%9B%86%E9%82%A6%E5%92%A8%E8%AF%A22027%E5%B9%B4Q1%E5%AD%98%E5%82%A8%E5%90%88%E7%BA%A6%E4%BB%B7%E5%B1%95%E6%9C%9B.md) | 投资研究 |
 | 2026-12-29 | [京东据报洽谈入股巴西零售商 Magazine Luiza，交易条件尚未披露](research/finance/2026-12-29_%E4%BA%AC%E4%B8%9C%E6%B4%BD%E8%B0%88%E5%85%A5%E8%82%A1%E5%B7%B4%E8%A5%BFMagazine-Luiza.md) | 投资研究 |
 | 2026-12-29 | [NEXTDC 拒绝数据中心资产换股方案：19.9% 权益与控制权是两回事](research/finance/2026-12-29_NEXTDC%E6%8B%92%E7%BB%9D%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E8%B5%84%E4%BA%A7%E6%8D%A2%E8%82%A1%E6%96%B9%E6%A1%88.md) | 投资研究 |
@@ -29,7 +30,6 @@
 | 2026-12-28 | [Claude Desktop 停止设备检查测试：离线发现与实际采集仍有多少未知？](research/ai-tech/2026-12-28_Claude-Desktop%E8%AE%BE%E5%A4%87%E6%A3%80%E6%9F%A5%E6%B5%8B%E8%AF%95%E4%B8%8E%E9%9A%90%E7%A7%81%E6%8A%AB%E9%9C%B2.md) | AI 技术研究 |
 | 2026-12-28 | [ChatGPT 广告能覆盖免费用户的成本吗？OpenAI 的 2027 年预期](research/ai-tech/2026-12-28_ChatGPT%E5%B9%BF%E5%91%8A%E4%B8%8E%E5%85%8D%E8%B4%B9%E7%94%A8%E6%88%B7%E6%88%90%E6%9C%AC.md) | AI 技术研究 |
 | 2026-12-28 | [Bret Taylor 谈企业 AI 智能体：为什么客服可能成为新的客户入口](research/ai-tech/2026-12-28_Bret-Taylor%E8%B0%88%E4%BC%81%E4%B8%9AAI%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8E%E5%AE%A2%E6%88%B7%E5%85%A5%E5%8F%A3.md) | AI 技术研究 |
-| 2026-12-28 | [让 AI 编程智能体列出设计取舍，有什么用？宝玉的 16 次试跑](research/ai-tech/2026-12-28_AI%E7%BC%96%E7%A8%8B%E8%AE%BE%E8%AE%A1%E5%8F%96%E8%88%8D%E6%B8%85%E5%8D%95%E5%AE%9E%E6%B5%8B.md) | AI 技术研究 |
 
 ## 社会话题
 
@@ -52,6 +52,7 @@
 
 | 日期 | 文档 |
 | --- | --- |
+| 2026-12-29 | [特斯拉电子门把手调查扩大至约 370 万辆：12V 失电如何影响重新进入](vehicle-tech/2026-12-29_%E7%89%B9%E6%96%AF%E6%8B%89%E7%94%B5%E5%AD%90%E9%97%A8%E6%8A%8A%E6%89%8B%E4%BD%8E%E5%8E%8B%E5%A4%B1%E6%95%88%E8%B0%83%E6%9F%A5%E6%89%A9%E5%A4%A7.md) |
 | 2026-12-25 | [特斯拉 FSD v15.2 预告：点选车位与车头朝向](vehicle-tech/2026-12-25_Tesla-FSD-v15.2%E7%82%B9%E9%80%89%E6%B3%8A%E8%BD%A6%E4%B8%8E%E8%BD%A6%E5%A4%B4%E6%9C%9D%E5%90%91.md) |
 | 2026-12-24 | [Tesla Cybercab 的能耗标签：176 MPGe 与 200 MPGe 设想](vehicle-tech/2026-12-24_Tesla-Cybercab%E8%83%BD%E8%80%97%E6%A0%87%E7%AD%BE%E4%B8%8E200-MPGe%E8%AE%BE%E6%83%B3.md) |
 | — | [ONOFF下 1拖多的 accmode屏幕控制梳理](vehicle-tech/ONOFF%E4%B8%8B1%E6%8B%96%E5%A4%9A%E7%9A%84accmode%E5%B1%8F%E5%B9%95%E6%8E%A7%E5%88%B6%E6%A2%B3%E7%90%86.md) |
