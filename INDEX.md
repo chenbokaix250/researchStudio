@@ -1,6 +1,6 @@
 # Research Studio 文档索引
 
-共收录 167 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 168 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
@@ -11,13 +11,14 @@
 | [投资研究](research/finance/finance_index.md) | 35 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
 | [AI 技术专题](#ai-技术专题) | 6 | 独立 AI 技术专题 |
-| [车载技术](#车载技术) | 5 | 汽车电子与车机技术 |
+| [车载技术](#车载技术) | 6 | 汽车电子与车机技术 |
 | [独立及其他研究](#独立及其他研究) | 2 | 跨领域研究报告 |
 
 ## 最新文章
 
 | 日期 | 文档 | 分类 |
 | --- | --- | --- |
+| 2026-12-30 | [特斯拉预告马来西亚将上线 FSD V14，推送时间与适配车型待公布](vehicle-tech/2026-12-30_%E7%89%B9%E6%96%AF%E6%8B%89%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9AFSD-V14%E4%B8%8A%E7%BA%BF%E9%A2%84%E5%91%8A.md) | 车载技术 |
 | 2026-12-29 | [特斯拉电子门把手调查扩大至约 370 万辆：12V 失电如何影响重新进入](vehicle-tech/2026-12-29_%E7%89%B9%E6%96%AF%E6%8B%89%E7%94%B5%E5%AD%90%E9%97%A8%E6%8A%8A%E6%89%8B%E4%BD%8E%E5%8E%8B%E5%A4%B1%E6%95%88%E8%B0%83%E6%9F%A5%E6%89%A9%E5%A4%A7.md) | 车载技术 |
 | 2026-12-29 | [Slate 电动皮卡已经投产：24,950 美元的基础款包含什么？](vehicle-tech/2026-12-29_Slate%E7%94%B5%E5%8A%A8%E7%9A%AE%E5%8D%A1%E6%8A%95%E4%BA%A7%E4%B8%8E%E5%9F%BA%E7%A1%80%E5%94%AE%E4%BB%B7.md) | 车载技术 |
 | 2026-12-29 | [集邦咨询预计 2027 年一季度 DRAM 涨幅收窄，NAND 合约价转跌](research/finance/2026-12-29_%E9%9B%86%E9%82%A6%E5%92%A8%E8%AF%A22027%E5%B9%B4Q1%E5%AD%98%E5%82%A8%E5%90%88%E7%BA%A6%E4%BB%B7%E5%B1%95%E6%9C%9B.md) | 投资研究 |
@@ -29,7 +30,6 @@
 | 2026-12-29 | [SpaceX 申请部署 Lunarlink：605 颗卫星如何连接月面与地球](research/ai-tech/2026-12-29_SpaceX%E6%9C%88%E7%90%83%E9%80%9A%E4%BF%A1%E7%BD%91%E7%BB%9CLunarlink%E7%94%B3%E8%AF%B7.md) | AI 技术研究 |
 | 2026-12-29 | [Codex Cloud 支持 iPhone 和 iPad 实时预览，原生安装仍需 Xcode](research/ai-tech/2026-12-29_Codex-Cloud%E7%9A%84iPhone%E4%B8%8EiPad%E5%AE%9E%E6%97%B6%E9%A2%84%E8%A7%88.md) | AI 技术研究 |
 | 2026-12-28 | [特朗普称不签先进 AI 芯片出口管制法案，国会文本将如何推进？](research/ai-tech/2026-12-28_%E7%BE%8E%E5%9B%BD%E5%85%88%E8%BF%9BAI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E4%B8%8E%E6%97%A0%E7%AD%BE%E7%BD%B2%E7%94%9F%E6%95%88.md) | AI 技术研究 |
-| 2026-12-28 | [Hacker News 的单机架构与爬虫流量](research/ai-tech/2026-12-28_Hacker-News%E5%8D%95%E6%9C%BA%E6%9E%B6%E6%9E%84%E4%B8%8E%E7%88%AC%E8%99%AB%E6%B5%81%E9%87%8F.md) | AI 技术研究 |
 
 ## 社会话题
 
@@ -52,6 +52,7 @@
 
 | 日期 | 文档 |
 | --- | --- |
+| 2026-12-30 | [特斯拉预告马来西亚将上线 FSD V14，推送时间与适配车型待公布](vehicle-tech/2026-12-30_%E7%89%B9%E6%96%AF%E6%8B%89%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9AFSD-V14%E4%B8%8A%E7%BA%BF%E9%A2%84%E5%91%8A.md) |
 | 2026-12-29 | [特斯拉电子门把手调查扩大至约 370 万辆：12V 失电如何影响重新进入](vehicle-tech/2026-12-29_%E7%89%B9%E6%96%AF%E6%8B%89%E7%94%B5%E5%AD%90%E9%97%A8%E6%8A%8A%E6%89%8B%E4%BD%8E%E5%8E%8B%E5%A4%B1%E6%95%88%E8%B0%83%E6%9F%A5%E6%89%A9%E5%A4%A7.md) |
 | 2026-12-29 | [Slate 电动皮卡已经投产：24,950 美元的基础款包含什么？](vehicle-tech/2026-12-29_Slate%E7%94%B5%E5%8A%A8%E7%9A%AE%E5%8D%A1%E6%8A%95%E4%BA%A7%E4%B8%8E%E5%9F%BA%E7%A1%80%E5%94%AE%E4%BB%B7.md) |
 | 2026-12-25 | [特斯拉 FSD v15.2 预告：点选车位与车头朝向](vehicle-tech/2026-12-25_Tesla-FSD-v15.2%E7%82%B9%E9%80%89%E6%B3%8A%E8%BD%A6%E4%B8%8E%E8%BD%A6%E5%A4%B4%E6%9C%9D%E5%90%91.md) |
