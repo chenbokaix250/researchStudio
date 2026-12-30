@@ -1,6 +1,6 @@
 # Research Studio 文档索引
 
-共收录 166 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 167 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- |
 | [AI 技术研究](research/ai-tech/ai-tech_index.md) | 82 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 36 | Android 架构、工作实践与商业研究 |
-| [投资研究](research/finance/finance_index.md) | 34 | 资产配置、标的跟踪与分析报告 |
+| [投资研究](research/finance/finance_index.md) | 35 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
 | [AI 技术专题](#ai-技术专题) | 6 | 独立 AI 技术专题 |
 | [车载技术](#车载技术) | 5 | 汽车电子与车机技术 |
@@ -21,6 +21,7 @@
 | 2026-12-29 | [特斯拉电子门把手调查扩大至约 370 万辆：12V 失电如何影响重新进入](vehicle-tech/2026-12-29_%E7%89%B9%E6%96%AF%E6%8B%89%E7%94%B5%E5%AD%90%E9%97%A8%E6%8A%8A%E6%89%8B%E4%BD%8E%E5%8E%8B%E5%A4%B1%E6%95%88%E8%B0%83%E6%9F%A5%E6%89%A9%E5%A4%A7.md) | 车载技术 |
 | 2026-12-29 | [Slate 电动皮卡已经投产：24,950 美元的基础款包含什么？](vehicle-tech/2026-12-29_Slate%E7%94%B5%E5%8A%A8%E7%9A%AE%E5%8D%A1%E6%8A%95%E4%BA%A7%E4%B8%8E%E5%9F%BA%E7%A1%80%E5%94%AE%E4%BB%B7.md) | 车载技术 |
 | 2026-12-29 | [集邦咨询预计 2027 年一季度 DRAM 涨幅收窄，NAND 合约价转跌](research/finance/2026-12-29_%E9%9B%86%E9%82%A6%E5%92%A8%E8%AF%A22027%E5%B9%B4Q1%E5%AD%98%E5%82%A8%E5%90%88%E7%BA%A6%E4%BB%B7%E5%B1%95%E6%9C%9B.md) | 投资研究 |
+| 2026-12-29 | [英伟达的大客户为何着手分散 AI 芯片采购](research/finance/2026-12-29_%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%A4%A7%E5%AE%A2%E6%88%B7%E7%9A%84AI%E8%8A%AF%E7%89%87%E9%87%87%E8%B4%AD%E5%A4%9A%E5%85%83%E5%8C%96.md) | 投资研究 |
 | 2026-12-29 | [京东据报洽谈入股巴西零售商 Magazine Luiza，交易条件尚未披露](research/finance/2026-12-29_%E4%BA%AC%E4%B8%9C%E6%B4%BD%E8%B0%88%E5%85%A5%E8%82%A1%E5%B7%B4%E8%A5%BFMagazine-Luiza.md) | 投资研究 |
 | 2026-12-29 | [NEXTDC 拒绝数据中心资产换股方案：19.9% 权益与控制权是两回事](research/finance/2026-12-29_NEXTDC%E6%8B%92%E7%BB%9D%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E8%B5%84%E4%BA%A7%E6%8D%A2%E8%82%A1%E6%96%B9%E6%A1%88.md) | 投资研究 |
 | 2026-12-29 | [宇树转笔仿真与 365 字节控制器](research/ai-tech/2026-12-29_%E5%AE%87%E6%A0%91%E8%BD%AC%E7%AC%94%E4%BB%BF%E7%9C%9F%E4%B8%8E365%E5%AD%97%E8%8A%82%E6%8E%A7%E5%88%B6%E5%99%A8.md) | AI 技术研究 |
@@ -29,7 +30,6 @@
 | 2026-12-29 | [Codex Cloud 支持 iPhone 和 iPad 实时预览，原生安装仍需 Xcode](research/ai-tech/2026-12-29_Codex-Cloud%E7%9A%84iPhone%E4%B8%8EiPad%E5%AE%9E%E6%97%B6%E9%A2%84%E8%A7%88.md) | AI 技术研究 |
 | 2026-12-28 | [特朗普称不签先进 AI 芯片出口管制法案，国会文本将如何推进？](research/ai-tech/2026-12-28_%E7%BE%8E%E5%9B%BD%E5%85%88%E8%BF%9BAI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E4%B8%8E%E6%97%A0%E7%AD%BE%E7%BD%B2%E7%94%9F%E6%95%88.md) | AI 技术研究 |
 | 2026-12-28 | [Hacker News 的单机架构与爬虫流量](research/ai-tech/2026-12-28_Hacker-News%E5%8D%95%E6%9C%BA%E6%9E%B6%E6%9E%84%E4%B8%8E%E7%88%AC%E8%99%AB%E6%B5%81%E9%87%8F.md) | AI 技术研究 |
-| 2026-12-28 | [Claude Desktop 停止设备检查测试：离线发现与实际采集仍有多少未知？](research/ai-tech/2026-12-28_Claude-Desktop%E8%AE%BE%E5%A4%87%E6%A3%80%E6%9F%A5%E6%B5%8B%E8%AF%95%E4%B8%8E%E9%9A%90%E7%A7%81%E6%8A%AB%E9%9C%B2.md) | AI 技术研究 |
 
 ## 社会话题
 
