@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 174 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 175 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 84 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 85 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 37 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 38 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
@@ -20,6 +20,7 @@
 | --- | --- | --- |
 | 2026-12-31 | [Grok Bot 的商家目录与购物流量](research/business/2026-12-31_Grok-Bot%E5%95%86%E5%AE%B6%E7%9B%AE%E5%BD%95%E4%B8%8E%E8%B4%AD%E7%89%A9%E6%B5%81%E9%87%8F.md) | 工作业务研究 |
 | 2026-12-31 | [马斯克回应 Claude 与 Grok 训练争议：暂停访问、恢复使用与数据权属](research/ai-tech/2026-12-31_%E9%A9%AC%E6%96%AF%E5%85%8B%E5%9B%9E%E5%BA%94Claude%E4%B8%8EGrok%E8%AE%AD%E7%BB%83%E4%BA%89%E8%AE%AE.md) | AI 技术研究 |
+| 2026-12-31 | [Grok 5 开放限量测试，工程基准结果仍待公开](research/ai-tech/2026-12-31_Grok-5%E9%99%90%E9%87%8F%E6%B5%8B%E8%AF%95%E4%B8%8E%E5%B7%A5%E7%A8%8B%E5%9F%BA%E5%87%86.md) | AI 技术研究 |
 | 2026-12-30 | [特斯拉预告马来西亚将上线 FSD V14，推送时间与适配车型待公布](vehicle-tech/2026-12-30_%E7%89%B9%E6%96%AF%E6%8B%89%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9AFSD-V14%E4%B8%8A%E7%BA%BF%E9%A2%84%E5%91%8A.md) | 车载技术 |
 | 2026-12-30 | [美联储 12 月纪要：几乎所有与会者预计仍需加息，幅度取决于通胀](research/finance/2026-12-30_%E7%BE%8E%E8%81%94%E5%82%A812%E6%9C%88%E7%BA%AA%E8%A6%81%E4%B8%8E%E5%90%8E%E7%BB%AD%E5%8A%A0%E6%81%AF%E6%9D%A1%E4%BB%B6.md) | 投资研究 |
 | 2026-12-30 | [2027 年元旦购汇报价与跨境汇款费用核查](research/finance/2026-12-30_%E5%85%83%E6%97%A6%E8%B4%AD%E6%B1%87%E6%8A%A5%E4%BB%B7%E4%B8%8E%E8%B7%A8%E5%A2%83%E6%B1%87%E6%AC%BE%E8%B4%B9%E7%94%A8%E6%A0%B8%E6%9F%A5.md) | 投资研究 |
@@ -29,7 +30,6 @@
 | 2026-12-29 | [Slate 电动皮卡已经投产：24,950 美元的基础款包含什么？](vehicle-tech/2026-12-29_Slate%E7%94%B5%E5%8A%A8%E7%9A%AE%E5%8D%A1%E6%8A%95%E4%BA%A7%E4%B8%8E%E5%9F%BA%E7%A1%80%E5%94%AE%E4%BB%B7.md) | 车载技术 |
 | 2026-12-29 | [集邦咨询预计 2027 年一季度 DRAM 涨幅收窄，NAND 合约价转跌](research/finance/2026-12-29_%E9%9B%86%E9%82%A6%E5%92%A8%E8%AF%A22027%E5%B9%B4Q1%E5%AD%98%E5%82%A8%E5%90%88%E7%BA%A6%E4%BB%B7%E5%B1%95%E6%9C%9B.md) | 投资研究 |
 | 2026-12-29 | [英伟达的大客户为何着手分散 AI 芯片采购](research/finance/2026-12-29_%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%A4%A7%E5%AE%A2%E6%88%B7%E7%9A%84AI%E8%8A%AF%E7%89%87%E9%87%87%E8%B4%AD%E5%A4%9A%E5%85%83%E5%8C%96.md) | 投资研究 |
-| 2026-12-29 | [京东据报洽谈入股巴西零售商 Magazine Luiza，交易条件尚未披露](research/finance/2026-12-29_%E4%BA%AC%E4%B8%9C%E6%B4%BD%E8%B0%88%E5%85%A5%E8%82%A1%E5%B7%B4%E8%A5%BFMagazine-Luiza.md) | 投资研究 |
 
 ## 社会话题
 
