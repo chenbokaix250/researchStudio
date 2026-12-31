@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 176 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 177 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 85 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 86 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 37 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 38 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
