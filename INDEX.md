@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 183 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 184 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 89 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 90 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 37 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 39 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
@@ -18,6 +18,7 @@
 
 | 日期 | 文档 | 分类 |
 | --- | --- | --- |
+| 2027-01-01 | [中国人工智能法草案：推动 AI 应用，也拟为关键系统设置更高安全义务](research/ai-tech/2027-01-01_%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95%E8%8D%89%E6%A1%88%E4%B8%8E%E5%85%B3%E9%94%AEAI%E5%88%86%E7%BA%A7%E6%B2%BB%E7%90%86.md) | AI 技术研究 |
 | 2026-12-31 | [美国联网汽车法案签署：汽车准入限制和“到 2042 年”的口径](vehicle-tech/2026-12-31_%E7%BE%8E%E5%9B%BD%E8%81%94%E7%BD%91%E6%B1%BD%E8%BD%A6%E5%AE%89%E5%85%A8%E6%B3%95%E6%A1%88%E7%AD%BE%E7%BD%B2%E4%B8%8E%E6%9C%9F%E9%99%90.md) | 车载技术 |
 | 2026-12-31 | [特斯拉德州 Robotaxi 授权名册突破 3,000 辆，Cybercab 占约 76%](vehicle-tech/2026-12-31_%E7%89%B9%E6%96%AF%E6%8B%89%E5%BE%B7%E5%B7%9ERobotaxi%E6%8E%88%E6%9D%83%E5%90%8D%E5%86%8C%E7%AA%81%E7%A0%B43000%E8%BE%86.md) | 车载技术 |
 | 2026-12-31 | [宝马、丰田和奔驰在华召回：冷却液泵、驱动线束与制动软管](vehicle-tech/2026-12-31_%E5%AE%9D%E9%A9%AC%E4%B8%B0%E7%94%B0%E5%A5%94%E9%A9%B0%E5%9C%A8%E5%8D%8E%E5%8F%AC%E5%9B%9E%E4%B8%8E%E6%95%85%E9%9A%9C%E9%93%BE.md) | 车载技术 |
@@ -29,7 +30,6 @@
 | 2026-12-31 | [Grok 5 开放限量测试，工程基准结果仍待公开](research/ai-tech/2026-12-31_Grok-5%E9%99%90%E9%87%8F%E6%B5%8B%E8%AF%95%E4%B8%8E%E5%B7%A5%E7%A8%8B%E5%9F%BA%E5%87%86.md) | AI 技术研究 |
 | 2026-12-31 | [Astra 游戏原型的局部时间模拟](research/ai-tech/2026-12-31_Astra%E6%B8%B8%E6%88%8F%E5%8E%9F%E5%9E%8B%E7%9A%84%E5%B1%80%E9%83%A8%E6%97%B6%E9%97%B4%E6%A8%A1%E6%8B%9F.md) | AI 技术研究 |
 | 2026-12-30 | [特斯拉预告马来西亚将上线 FSD V14，推送时间与适配车型待公布](vehicle-tech/2026-12-30_%E7%89%B9%E6%96%AF%E6%8B%89%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9AFSD-V14%E4%B8%8A%E7%BA%BF%E9%A2%84%E5%91%8A.md) | 车载技术 |
-| 2026-12-30 | [美联储 12 月纪要：几乎所有与会者预计仍需加息，幅度取决于通胀](research/finance/2026-12-30_%E7%BE%8E%E8%81%94%E5%82%A812%E6%9C%88%E7%BA%AA%E8%A6%81%E4%B8%8E%E5%90%8E%E7%BB%AD%E5%8A%A0%E6%81%AF%E6%9D%A1%E4%BB%B6.md) | 投资研究 |
 
 ## 社会话题
 
