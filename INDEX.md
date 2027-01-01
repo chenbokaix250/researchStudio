@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 180 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 181 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 88 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 89 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 37 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 38 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
@@ -25,11 +25,11 @@
 | 2026-12-31 | [Starcloud 获准部署最多 8.8 万颗轨道数据中心卫星](research/ai-tech/2026-12-31_Starcloud%E8%BD%A8%E9%81%93%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%8D%AB%E6%98%9F%E8%AE%B8%E5%8F%AF.md) | AI 技术研究 |
 | 2026-12-31 | [River-1-Base：2.66 万亿参数的稀疏模型如何降低预训练计算量](research/ai-tech/2026-12-31_River-1-Base%E7%A8%80%E7%96%8FMoE%E4%B8%8E%E9%A2%84%E8%AE%AD%E7%BB%83%E6%95%88%E7%8E%87.md) | AI 技术研究 |
 | 2026-12-31 | [Grok 5 开放限量测试，工程基准结果仍待公开](research/ai-tech/2026-12-31_Grok-5%E9%99%90%E9%87%8F%E6%B5%8B%E8%AF%95%E4%B8%8E%E5%B7%A5%E7%A8%8B%E5%9F%BA%E5%87%86.md) | AI 技术研究 |
+| 2026-12-31 | [Astra 游戏原型的局部时间模拟](research/ai-tech/2026-12-31_Astra%E6%B8%B8%E6%88%8F%E5%8E%9F%E5%9E%8B%E7%9A%84%E5%B1%80%E9%83%A8%E6%97%B6%E9%97%B4%E6%A8%A1%E6%8B%9F.md) | AI 技术研究 |
 | 2026-12-30 | [特斯拉预告马来西亚将上线 FSD V14，推送时间与适配车型待公布](vehicle-tech/2026-12-30_%E7%89%B9%E6%96%AF%E6%8B%89%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9AFSD-V14%E4%B8%8A%E7%BA%BF%E9%A2%84%E5%91%8A.md) | 车载技术 |
 | 2026-12-30 | [美联储 12 月纪要：几乎所有与会者预计仍需加息，幅度取决于通胀](research/finance/2026-12-30_%E7%BE%8E%E8%81%94%E5%82%A812%E6%9C%88%E7%BA%AA%E8%A6%81%E4%B8%8E%E5%90%8E%E7%BB%AD%E5%8A%A0%E6%81%AF%E6%9D%A1%E4%BB%B6.md) | 投资研究 |
 | 2026-12-30 | [2027 年元旦购汇报价与跨境汇款费用核查](research/finance/2026-12-30_%E5%85%83%E6%97%A6%E8%B4%AD%E6%B1%87%E6%8A%A5%E4%BB%B7%E4%B8%8E%E8%B7%A8%E5%A2%83%E6%B1%87%E6%AC%BE%E8%B4%B9%E7%94%A8%E6%A0%B8%E6%9F%A5.md) | 投资研究 |
 | 2026-12-30 | [NRG 与 AI 数据中心签下长期供电协议：约 1 吉瓦负荷如何配电](research/finance/2026-12-30_NRG%E5%BE%97%E5%B7%9EAI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E4%BE%9B%E7%94%B5%E5%8D%8F%E8%AE%AE.md) | 投资研究 |
-| 2026-12-30 | [Qwen-Image-3.5 发布：多轮编辑、十张参考图与透明输出](research/ai-tech/2026-12-30_Qwen-Image-3.5%E5%A4%9A%E8%BD%AE%E7%BC%96%E8%BE%91%E4%B8%8E%E9%80%8F%E6%98%8E%E8%BE%93%E5%87%BA.md) | AI 技术研究 |
 
 ## 社会话题
 
