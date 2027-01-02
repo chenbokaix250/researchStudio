@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 189 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 190 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 94 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 95 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 37 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 39 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
@@ -19,6 +19,7 @@
 | 日期 | 文档 | 分类 |
 | --- | --- | --- |
 | 2027-01-02 | [Peter Yang 的 Grok 5 原型任务对比](research/ai-tech/2027-01-02_Peter-Yang%E7%9A%84Grok-5%E5%8E%9F%E5%9E%8B%E4%BB%BB%E5%8A%A1%E5%AF%B9%E6%AF%94.md) | AI 技术研究 |
+| 2027-01-02 | [Ethan Mollick 谈 AI 小说：读者赋予文本的意义](research/ai-tech/2027-01-02_Ethan-Mollick%E8%B0%88AI%E5%B0%8F%E8%AF%B4%E4%B8%8E%E8%AF%BB%E8%80%85%E8%B5%8B%E4%BA%88%E7%9A%84%E6%84%8F%E4%B9%89.md) | AI 技术研究 |
 | 2027-01-01 | [比亚迪 2026 年销量约 461 万辆，海外乘用车及皮卡增长 76.5%](vehicle-tech/2027-01-01_%E6%AF%94%E4%BA%9A%E8%BF%AA2026%E9%94%80%E9%87%8F%E4%B8%8E%E6%B5%B7%E5%A4%96%E5%A2%9E%E9%95%BF.md) | 车载技术 |
 | 2027-01-01 | [中国人工智能法草案：推动 AI 应用，也拟为关键系统设置更高安全义务](research/ai-tech/2027-01-01_%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95%E8%8D%89%E6%A1%88%E4%B8%8E%E5%85%B3%E9%94%AEAI%E5%88%86%E7%BA%A7%E6%B2%BB%E7%90%86.md) | AI 技术研究 |
 | 2027-01-01 | [Plaud 披露云端文件遭未授权访问，涉及部分录音、转写和 AI 摘要](research/ai-tech/2027-01-01_Plaud%E4%BA%91%E7%AB%AF%E5%BD%95%E9%9F%B3%E4%B8%8E%E8%BD%AC%E5%86%99%E6%96%87%E4%BB%B6%E4%BA%8B%E4%BB%B6.md) | AI 技术研究 |
@@ -29,7 +30,6 @@
 | 2026-12-31 | [宝马、丰田和奔驰在华召回：冷却液泵、驱动线束与制动软管](vehicle-tech/2026-12-31_%E5%AE%9D%E9%A9%AC%E4%B8%B0%E7%94%B0%E5%A5%94%E9%A9%B0%E5%9C%A8%E5%8D%8E%E5%8F%AC%E5%9B%9E%E4%B8%8E%E6%95%85%E9%9A%9C%E9%93%BE.md) | 车载技术 |
 | 2026-12-31 | [标普 500 全年上涨 6.14%，最后四个月连续下跌](research/finance/2026-12-31_%E6%A0%87%E6%99%AE500%E5%B9%B4%E6%B6%A86.14%E4%B8%8E%E5%B9%B4%E6%9C%AB%E5%9B%9B%E8%BF%9E%E8%B7%8C.md) | 投资研究 |
 | 2026-12-31 | [Grok Bot 的商家目录与购物流量](research/business/2026-12-31_Grok-Bot%E5%95%86%E5%AE%B6%E7%9B%AE%E5%BD%95%E4%B8%8E%E8%B4%AD%E7%89%A9%E6%B5%81%E9%87%8F.md) | 工作业务研究 |
-| 2026-12-31 | [马斯克回应 Claude 与 Grok 训练争议：暂停访问、恢复使用与数据权属](research/ai-tech/2026-12-31_%E9%A9%AC%E6%96%AF%E5%85%8B%E5%9B%9E%E5%BA%94Claude%E4%B8%8EGrok%E8%AE%AD%E7%BB%83%E4%BA%89%E8%AE%AE.md) | AI 技术研究 |
 
 ## 社会话题
 
