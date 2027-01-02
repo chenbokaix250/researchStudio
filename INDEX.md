@@ -1,12 +1,12 @@
 # Research Studio 文档索引
 
-共收录 188 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
+共收录 189 篇文档。新增文章后运行 `python3 scripts/update_indexes.py` 同步索引。
 
 ## 分类导航
 
 | 分类 | 文档数 | 内容 |
 | --- | ---: | --- |
-| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 93 | AI Agent、大模型、知识库与工程实践 |
+| [AI 技术研究](research/ai-tech/ai-tech_index.md) | 94 | AI Agent、大模型、知识库与工程实践 |
 | [工作业务研究](research/business/business_index.md) | 37 | Android 架构、工作实践与商业研究 |
 | [投资研究](research/finance/finance_index.md) | 39 | 资产配置、标的跟踪与分析报告 |
 | [社会话题](#社会话题) | 1 | 社会现象与热点 |
@@ -22,6 +22,7 @@
 | 2027-01-01 | [比亚迪 2026 年销量约 461 万辆，海外乘用车及皮卡增长 76.5%](vehicle-tech/2027-01-01_%E6%AF%94%E4%BA%9A%E8%BF%AA2026%E9%94%80%E9%87%8F%E4%B8%8E%E6%B5%B7%E5%A4%96%E5%A2%9E%E9%95%BF.md) | 车载技术 |
 | 2027-01-01 | [中国人工智能法草案：推动 AI 应用，也拟为关键系统设置更高安全义务](research/ai-tech/2027-01-01_%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95%E8%8D%89%E6%A1%88%E4%B8%8E%E5%85%B3%E9%94%AEAI%E5%88%86%E7%BA%A7%E6%B2%BB%E7%90%86.md) | AI 技术研究 |
 | 2027-01-01 | [Plaud 披露云端文件遭未授权访问，涉及部分录音、转写和 AI 摘要](research/ai-tech/2027-01-01_Plaud%E4%BA%91%E7%AB%AF%E5%BD%95%E9%9F%B3%E4%B8%8E%E8%BD%AC%E5%86%99%E6%96%87%E4%BB%B6%E4%BA%8B%E4%BB%B6.md) | AI 技术研究 |
+| 2027-01-01 | [Dan Wang 年度信：AI 能读懂我们之后，谁来做判断？](research/ai-tech/2027-01-01_Dan-Wang%E5%B9%B4%E5%BA%A6%E4%BF%A1%E4%B8%8EAI%E6%97%B6%E4%BB%A3%E7%9A%84%E5%88%A4%E6%96%AD%E6%9D%83.md) | AI 技术研究 |
 | 2027-01-01 | [Arcee 开放 Neo-Flash 与 Neo-Lite 权重：循环层与稀疏预训练](research/ai-tech/2027-01-01_Arcee-Neo%E5%BE%AA%E7%8E%AF%E5%B1%82%E4%B8%8E%E7%A8%80%E7%96%8F%E9%A2%84%E8%AE%AD%E7%BB%83.md) | AI 技术研究 |
 | 2026-12-31 | [美国联网汽车法案签署：汽车准入限制和“到 2042 年”的口径](vehicle-tech/2026-12-31_%E7%BE%8E%E5%9B%BD%E8%81%94%E7%BD%91%E6%B1%BD%E8%BD%A6%E5%AE%89%E5%85%A8%E6%B3%95%E6%A1%88%E7%AD%BE%E7%BD%B2%E4%B8%8E%E6%9C%9F%E9%99%90.md) | 车载技术 |
 | 2026-12-31 | [特斯拉德州 Robotaxi 授权名册突破 3,000 辆，Cybercab 占约 76%](vehicle-tech/2026-12-31_%E7%89%B9%E6%96%AF%E6%8B%89%E5%BE%B7%E5%B7%9ERobotaxi%E6%8E%88%E6%9D%83%E5%90%8D%E5%86%8C%E7%AA%81%E7%A0%B43000%E8%BE%86.md) | 车载技术 |
@@ -29,7 +30,6 @@
 | 2026-12-31 | [标普 500 全年上涨 6.14%，最后四个月连续下跌](research/finance/2026-12-31_%E6%A0%87%E6%99%AE500%E5%B9%B4%E6%B6%A86.14%E4%B8%8E%E5%B9%B4%E6%9C%AB%E5%9B%9B%E8%BF%9E%E8%B7%8C.md) | 投资研究 |
 | 2026-12-31 | [Grok Bot 的商家目录与购物流量](research/business/2026-12-31_Grok-Bot%E5%95%86%E5%AE%B6%E7%9B%AE%E5%BD%95%E4%B8%8E%E8%B4%AD%E7%89%A9%E6%B5%81%E9%87%8F.md) | 工作业务研究 |
 | 2026-12-31 | [马斯克回应 Claude 与 Grok 训练争议：暂停访问、恢复使用与数据权属](research/ai-tech/2026-12-31_%E9%A9%AC%E6%96%AF%E5%85%8B%E5%9B%9E%E5%BA%94Claude%E4%B8%8EGrok%E8%AE%AD%E7%BB%83%E4%BA%89%E8%AE%AE.md) | AI 技术研究 |
-| 2026-12-31 | [Starcloud 获准部署最多 8.8 万颗轨道数据中心卫星](research/ai-tech/2026-12-31_Starcloud%E8%BD%A8%E9%81%93%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%8D%AB%E6%98%9F%E8%AE%B8%E5%8F%AF.md) | AI 技术研究 |
 
 ## 社会话题
 
